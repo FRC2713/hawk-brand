@@ -10,7 +10,9 @@ const sourceParagraphs = JSON.parse(await readFile('sources/wording.json','utf8'
 for (const paragraph of sourceParagraphs) assert(guide.includes(normalize(paragraph)),`Source wording changed: ${paragraph}`);
 assert.equal((html.match(/class="guide-section"/g)||[]).length,14,'Keep all fourteen source sections');
 assert(!/https?:\/\/(?:docs|drive)\.google\.com\//i.test(html),'Internal link in public site');
-assert((html.match(/class="hex-patch"/g)||[]).length > 20,'Render source HEX values as color patches');
+const visibleHexValues=html.replace(/<[^>]*>/g,' ').match(/#[0-9a-fA-F]{6}\b/g)||[];
+assert(visibleHexValues.length>0,'Expected HEX values in the source guide');
+assert.equal((html.match(/class="hex-patch"/g)||[]).length,visibleHexValues.length,'Every visible HEX value needs a color patch');
 assert(!html.includes('{{'), 'Unexpanded template token');
 assert(!html.includes('<!-- palette -->'), 'Unexpanded palette');
 const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
