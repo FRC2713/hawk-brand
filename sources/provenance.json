@@ -1,0 +1,38 @@
+{
+  "source": {
+    "title": "Red Hawk Robotics 2713 - Brand Quick Reference.docx",
+    "edition": "September 2026 working reference",
+    "modified": "2026-12-04T16:19:16.370Z",
+    "revision": "AIABs58RaglztplKGUPEa0tEch1ehRyd_bp88gSgH-tTZxgMd7Ol4lJ9d1z2lVFvw-ks8_-G1AkF7Vt9R_FyJQp7quRdyM4oWGI",
+    "retrieved": "2026-12-06"
+  },
+  "decisions": [
+    {
+      "topic": "Source wording",
+      "decision": "Preserve the document wording in BRAND.md and the rendered guide. Only HTML/Markdown structure, navigation, and linked asset downloads are added. Agent advice and source discrepancies are recorded separately."
+    },
+    {
+      "topic": "Typography update",
+      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06. This update is recorded separately in brand/updates.md. The source document typography wording is preserved."
+    }
+  ],
+  "fonts": {
+    "source": "Fontsource packages from existing Hawk Eye installation",
+    "distribution": "Latin WOFF2 subsets; each family's license is bundled",
+    "sfSportsNight": {
+      "source": "Existing user QRScout repository, src/assets/fonts/SF Sports Night.ttf",
+      "copyright": "v1.0 Created by ShyWedge, 1999. (http://welcome.to/ShyFonts)",
+      "sha256": "f6ec52534c66bde7fc70329754fe093ed2afee7ab1a1ba6ea4ffb552fab2e3ef",
+      "license": "Not an OFL font. Retains original author terms; no additional redistribution license is granted by this repository."
+    }
+  },
+  "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Internal links and file IDs omitted by user request.",
+  "officialReferenceCheck": {
+    "url": "https://www.firstinspires.org/brand/logos-guidelines",
+    "checked": "2026-12-06",
+    "scope": "Confirmed official entry point links branding guidelines, IP policy, and logo downloads. The dated team summary was not replaced with a claim of current authorization."
+  },
+  "publication": {
+    "internalLinks": "Removed from public source, snapshots, manifest, site, and local root commit before publication, as requested 2026-12-06."
+  }
+}

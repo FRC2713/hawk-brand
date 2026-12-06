@@ -1,0 +1,278 @@
+[
+  {
+    "path": "assets/logos/wing-single-white.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "67b4d33ffaaf9c1492c153593e8e528b9e686b787a9aad406845df5f9446ebcc",
+    "bytes": 735,
+    "viewBox": "0 0 1041.46 331.42",
+    "fills": [
+      "#FFFFFF"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/2713-black.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "ce8c2f355b8a415154e461d347028a12169a38ac85afd65b30eefd9b8ad2c92f",
+    "bytes": 1269,
+    "viewBox": "0 0 849.61 247.09",
+    "fills": [
+      "#000000"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/2713-grey.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "05f64e269f5c0ad45777098c779dd665e493ea086758b27aff10abb3cbc2b469",
+    "bytes": 1269,
+    "viewBox": "0 0 849.61 247.09",
+    "fills": [
+      "#A3A19E"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/2713-red.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "4c6d465453cbc7f8b57145280cedba513970e0d3b2e4a9678f16a4da454787ef",
+    "bytes": 1269,
+    "viewBox": "0 0 849.61 247.09",
+    "fills": [
+      "#BA0C2F"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/2713-white.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "3774f59986e2063d46f6be327e0b9c539817cc2dc74c3eee12ec1025651a3e83",
+    "bytes": 1269,
+    "viewBox": "0 0 849.61 247.09",
+    "fills": [
+      "#FFFFFF"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/lockup-black.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "c673baed186d18588e710964c4dd6ab2c1c1bf1337cb6a10eeb73ff70f202e40",
+    "bytes": 14828,
+    "viewBox": "0 0 1554.99 317.3",
+    "fills": [
+      "#000000"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/lockup-grey.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "6b1d4d401dffd8ca331184f7d816cf3338c87df9cd9850cf57255240026aceb9",
+    "bytes": 14828,
+    "viewBox": "0 0 1554.99 317.3",
+    "fills": [
+      "#A3A19E"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/lockup-red.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "543dedd0842717501fb79879f63687393f9fea3f4e9c0db7746551de8337e16f",
+    "bytes": 14828,
+    "viewBox": "0 0 1554.99 317.3",
+    "fills": [
+      "#BA0C2F"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/lockup-white.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "aba5b522a5898fc7fb24be8ca0428ed24bdb88f0d0449b4470b88d58820359b8",
+    "bytes": 14828,
+    "viewBox": "0 0 1554.99 317.3",
+    "fills": [
+      "#FFFFFF"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/stacked-black.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "75d69f131593f29b9b5af0ce7a87f996c00d237d4d2587895cc5e43d31a79364",
+    "bytes": 16009,
+    "viewBox": "0 0 1554.99 583.99",
+    "fills": [
+      "#000000"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/stacked-grey.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "9d067ea6bdb53efea7e79991546f383cb398c0876cee5e15f9e29d28ca968ffa",
+    "bytes": 16009,
+    "viewBox": "0 0 1554.99 583.99",
+    "fills": [
+      "#A3A19E"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/stacked-red.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "499731ef2f073d08518334ec574297cfd0967448ad6eb75fffe983cc5ff9c254",
+    "bytes": 16009,
+    "viewBox": "0 0 1554.99 583.99",
+    "fills": [
+      "#BA0C2F"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/stacked-white.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "6773d3babfa5e60cfc489b675e7218d4f2360e56e738158150985ccd1817ba01",
+    "bytes": 16009,
+    "viewBox": "0 0 1554.99 583.99",
+    "fills": [
+      "#FFFFFF"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-double-black.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "bb520df62a65647832b89f164494f57ecae7faf511c48e29a7c622fb6adba7c0",
+    "bytes": 1171,
+    "viewBox": "0 0 1338 274.05",
+    "fills": [
+      "#000000"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-double-grey.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "866b46f0f428868f41e7ecd4a13da87da59f371f202d48be1df2959e37baba21",
+    "bytes": 1171,
+    "viewBox": "0 0 1338 274.05",
+    "fills": [
+      "#A3A19E"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-double-red.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "0f8f704afe35052da22e3de47b6ed41cda716f494d911542429797021c39743d",
+    "bytes": 1171,
+    "viewBox": "0 0 1338 274.05",
+    "fills": [
+      "#BA0C2F"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-double-white.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "36472fe3a91c93a2a5d6a1b00e975c31c7f174f80110a31e41f356d73cf41945",
+    "bytes": 1171,
+    "viewBox": "0 0 1338 274.05",
+    "fills": [
+      "#FFFFFF"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-single-black.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "016d7b1caae16bbb6f619475a7ecf7d3e90cf25cfef4524811eaccb4cf9564b2",
+    "bytes": 735,
+    "viewBox": "0 0 1041.46 331.42",
+    "fills": [
+      "#000000"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-single-grey.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "83ee5c0bdad9d5fcb1faa2d526f761275d013ca6d6816a7879581445ca6e98c2",
+    "bytes": 735,
+    "viewBox": "0 0 1041.46 331.42",
+    "fills": [
+      "#A3A19E"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-single-red.svg",
+    "retrieved": "2026-12-06",
+    "sha256": "33397173b62085a06fe45119671f7e6b93d7083ae74e6a776929f5c015e0b329",
+    "bytes": 735,
+    "viewBox": "0 0 1041.46 331.42",
+    "fills": [
+      "#BA0C2F"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/textures/variant-a-portrait.png",
+    "retrieved": "2026-12-06",
+    "sha256": "57f7b803e7842543994f5b6508c7cd32c14b075535578ae02d0f9d1d5742a178",
+    "bytes": 153224,
+    "width": 1700,
+    "height": 2200,
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/textures/variant-a-widescreen.png",
+    "retrieved": "2026-12-06",
+    "sha256": "504fbd557b2a192e2966f0683e85887b36a6df1d8d6e754716f843325fae2652",
+    "bytes": 106738,
+    "width": 2000,
+    "height": 1125,
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/textures/variant-b-portrait.png",
+    "retrieved": "2026-12-06",
+    "sha256": "19df380cd92f0c62595e38e41c12981b7346d34099721c9ce6eebeab280949a8",
+    "bytes": 417348,
+    "width": 1700,
+    "height": 2200,
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/textures/variant-b-widescreen.png",
+    "retrieved": "2026-12-06",
+    "sha256": "4b6351a1e3b0bab30cdc569b6fd734fa1b8b0a9b7eacdff3a8c2b4e607aea346",
+    "bytes": 144365,
+    "width": 2000,
+    "height": 1125,
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  }
+]

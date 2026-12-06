@@ -1,0 +1,339 @@
+# Brand Quick Reference
+
+Red Hawk Robotics · Team 2713 · Melrose, MA.
+
+September 2026
+
+## 1 · About This Guide
+
+This is Red Hawk Robotics' working brand reference. Our color palette still traces back to Melrose Public Schools' official Brand Identity System — we're a school-affiliated program and our logo files use the district's exact red. But our team materials (like Engineering Portfolio) have developed their own energy: bold stencil-style headers, tone-on-tone background texture built from our own wing mark, and a punchier, more modern layout system. The direction we're deliberately pushing is modern motorsport — the graphic language of Formula 1 liveries and broadcast timing screens: one repeated angle, oversized italic caps, and data set like a timing tower. School colors, with a racing attitude.
+
+This guide documents that team-specific system — the one to use for engineering portfolios, sponsor decks, social graphics, and most team and public-facing material. Save the plain district-style treatment for anything that must formally represent Melrose Public Schools as an institution, which is rare for this team.
+
+## 2 · Color Palette
+
+Eight defined colors. Four of the eight — True Red, White, Black, and Cool Grey 7 — are the Melrose Public Schools palette verbatim, now carrying the district's own production values. Charcoal, Light Grey, and Light Teal are team additions; Tone Red exists only inside the texture.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>COLOR</strong></p></div><div class="source-layout-cell"><p><strong>HEX</strong></p></div><div class="source-layout-cell"><p><strong>USE FOR</strong></p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>True Red</strong>  (primary)</p></div><div class="source-layout-cell"><p>#BA0C2F</p></div><div class="source-layout-cell"><p>Dominant color. Backgrounds, logos, headers, primary buttons and CTAs.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Tone Red</strong>  (texture)</p></div><div class="source-layout-cell"><p>#C91F43</p></div><div class="source-layout-cell"><p>The tone-on-tone background pattern only. Never text.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Charcoal</strong>  (secondary)</p></div><div class="source-layout-cell"><p>#333333</p></div><div class="source-layout-cell"><p>UI text, high-contrast backgrounds, alternate logo color.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Black</strong>  (district)</p></div><div class="source-layout-cell"><p>#000000</p></div><div class="source-layout-cell"><p>The school district's secondary color.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Cool Grey 7</strong>  (district)</p></div><div class="source-layout-cell"><p>#A3A19E</p></div><div class="source-layout-cell"><p>The school district’s grey.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Light Grey</strong>  (surface)</p></div><div class="source-layout-cell"><p>#F2F2F2</p></div><div class="source-layout-cell"><p>Callout and table-row surfaces, page panels. The &quot;light grey background&quot; the logo rules refer to.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>White</strong></p></div><div class="source-layout-cell"><p>#FFFFFF</p></div><div class="source-layout-cell"><p>Backgrounds; reversed logo and text on red or charcoal.</p></div></div><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Light Teal</strong>  (tertiary)</p></div><div class="source-layout-cell"><p>#5FC7BA</p></div><div class="source-layout-cell"><p>Accent only: icons, tags, dividers, chart highlights. Limited uses as text.</p></div></div></div>
+
+Do not introduce colors outside this palette for standing team materials (shirts, banners, sponsor decks, pit displays). Occasional expanded palettes may be used for special one-off initiatives with pre-approval from team leadership.
+
+## 3 · Color Values for Production
+
+The HEX codes listed above are not enough for production goods alone. For shirts, banners, pit displays, print and embroidery jobs other color definitions are needed to ensure consistent and on-brand coloring for production goods. If you send a vendor only a HEX value, the vendor picks the ink, and our red drifts from job to job. The True Red and Cool Grey 7 values below are the district's own published specifications, taken from the Melrose Brand Identity System.
+
+| COLOR | RGB | CMYK (COATED) | PANTONE | THREAD |
+| --- | --- | --- | --- | --- |
+| True Red | 186 · 12 · 47 | 3 · 100 · 70 · 12 | 200 C | _NEEDS INPUT_ |
+| Tone Red | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
+| Charcoal | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
+| Black | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
+| Cool Grey 7 | 163 · 161 · 158 | 3 · 1 · 0 · 39 | Cool Grey 7 | _NEEDS INPUT_ |
+| Light Grey | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
+| White | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
+| Light Teal | 95 · 199 · 186 | 52 · 0 · 27 · 22 | 3252 C _VERIFY_ | _NEEDS INPUT_ |
+
+True Red is Pantone 200 C. It is best practice to provide a vendor with all available codes for the color to be produced. Where possible and applicable, provide the Pantone, HEX, and CMYK codes to all producers.
+
+Embroidery: record the thread brand and number the first vendor actually stitches (e.g. Madeira Polyneon ####), then reuse it forever. Thread is matched by eye at the shop unless you name it.
+
+Screen-print on a dark garment: red on black loses saturation. Ask for a white underbase.
+
+## 4 · Accessibility & Contrast
+
+Text color choices are checked against WCAG 2.1 ([webaim.org/resources/contrastchecker](http://webaim.org/resources/contrastchecker)). Three rules to always follow:
+
+White text only on True Red, Charcoal, or Ink Black backgrounds. Charcoal text on True Red fails badly (1.9:1) — never put charcoal or dark text on a red background or on the red texture.
+
+Light Teal is an accent color only. It fails as text and as a text background against white. Use it for icons, dividers, tags, and chart highlights.
+
+Never encode information by color alone. In charts, pair every color with a label, a pattern, or a direct annotation — a teal-vs-red chart is unreadable to a red-green colorblind viewer and to anyone reading a grayscale printout of our portfolio.
+
+| SAMPLE | COMBINATION | RATIO | RESULT |
+| --- | --- | --- | --- |
+| Aa 24 | Black text / White bg | 21.0 : 1 | Pass — AA all sizes |
+| Aa 24 | White text /Black bg | 21.0 : 1 | Pass — AA all sizes |
+| Aa 24 | White text / Charcoal bg | 12.6 : 1 | Pass — AA all sizes |
+| Aa 24 | Charcoal text / White bg | 12.6 : 1 | Pass — AA all sizes |
+| Aa 24 | White text / True Red bg | 6.6 : 1 | Pass — AA all sizes |
+| Aa 24 | True Red text / White bg | 6.6 : 1 | Pass — AA all sizes |
+| Aa 24 | Teal text / Charcoal bg | 6.2 : 1 | Pass — AA all sizes |
+| Aa 24 | Cool Grey 7 text / Charcoal bg | 4.9 : 1 | Pass — AA normal text only |
+| Aa 24 | Charcoal text / True Red bg | 1.9 : 1 | Fail — never |
+| Aa 24 | Cool Grey 7 text / White bg | 2.6 : 1 | Fail — never as text |
+| Aa 24 | Teal text or bg / White | 2.0 : 1 | Fail — accent only |
+
+## 5 · Signature Background Texture
+
+Our red panels aren't flat — they carry a subtle tone-on-tone pattern made from our own wing mark and 2713 numerals, tinted Tone Red. It's the most distinctive piece of our current visual identity. Always use the supplied files. The spec below is measured from those files, so the texture can be rebuilt exactly if one is ever lost.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h3><strong>Variant A — Oversized marks</strong></h3><p>The wing mark set into the top-right corner and the 2713 numerals into the bottom-left, each flush to its edges. For section dividers, cover pages, and full-bleed panels.</p></div><div class="source-layout-cell"><h3><strong>Variant B — Tessellated pattern</strong></h3><p>The wing mark alone, tiled in a brick-offset grid. The smaller marks read as a subtler, more even texture.</p></div></div></div>
+
+#### Reconstruction spec
+
+| PARAMETER | VARIANT A | VARIANT B |
+| --- | --- | --- |
+| Base fill | True Red #BA0C2F, flat | True Red #BA0C2F, flat |
+| Marks used | Wing mark (top-right) + 2713 (bottom-left) | Wing mark only |
+| Mark fill | Tone Red #C91F43 at 100% in both variants — one tint, no opacity math |  |
+| Mark scale | Wing ≈ 37% of the long edge; 2713 ≈ 42% | Wing ≈ 16% of the long edge |
+| Repeat | None — two marks, hand-placed, each sitting flush to two edges | Horizontal pitch 1.5× mark width; vertical pitch 2.6× mark height; alternate rows offset 50% |
+| Rotation | 0° — marks stay upright | 0° — no rotated or mirrored tiles |
+| Supplied sizes | Widescreen 2000 × 1125 px (Slides) and portrait 1700 × 2200 px (Docs), PNG, both variants |  |
+
+Always built from our own marks (wing or 2713) — never a generic pattern or stock texture.
+
+Tint stays subtle: one Tone Red on True Red, at full opacity, never a third color.
+
+Ready-made backgrounds live in 0.2_Textures: both variants, widescreen and portrait.
+
+Variant A's marks sit flush to opposite corners — touching the edges, never cropped by them — and the middle is empty. That empty diagonal is where the title goes — don't fill it with a second element.
+
+## 6 · Typography
+
+Barlow for headings — a clean grotesque sans with a slightly rounded warmth, uncondensed, so it stays legible at heading sizes. Barlow Condensed is the display cut, for large statements. Open Sans for body — a neutral workhorse that pairs cleanly with Barlow without competing. Roboto Mono for figures only. All four are free Google Fonts, available in Docs and Slides with nothing to install, and already wired into our templates.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Why we don't use the district's typefaces -</strong> The district system specifies a custom athletic display face (which exists only as logo artwork and cannot be typeset) and <strong>Univers</strong> as its secondary text face. Univers is a licensed commercial typeface and is not available in Google Docs or Slides. Barlow and Open Sans are our documented substitutes: Barlow's slightly squared grotesque forms echo the district's letterforms, and both are free and pre-installed.</p></div></div></div>
+
+| FAMILY | CUTS WE USE | ROLE | SOURCE |
+| --- | --- | --- | --- |
+| Barlow | Bold Italic, Semi Bold, Normal | All headings, subtitles, table headers | Google Fonts — add via More fonts |
+| Barlow Condensed | Bold Italic | Display, 20pt and up | Google Fonts — add via More fonts |
+| Open Sans | Normal, Semi Bold | Body copy, captions, table cells | Built into Docs and Slides |
+| Roboto Mono | Normal, Bold | Numbers only: scores, times, dimensions — tabular figures | Built into Docs and Slides |
+| SF Sports Night |  | Can be used for portfolios and design forward collateral built outside of Google Drive | Not available for Google Products, Install from 0.1_Fonts |
+| Univers<br>(district font) | — | Not used — licensed, unavailable in Google Workspace | Substituted by Barlow / Open Sans |
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong><em>BUILT TO COMPETE</em></strong></p><p><strong>Barlow Condensed Bold Italic, caps,</strong> <strong>20</strong><strong>pt+.</strong> Cover titles, divider slides, banners, shirt backs. Below 20pt it stops reading as display and starts competing with Heading 1, which stays uncondensed.</p></div><div class="source-layout-cell"><p><strong>6.1</strong><strong>s</strong> <strong>· 115 · 98.6</strong><strong>%</strong></p><p><strong>Roboto Mono for figures only</strong> — scores, cycle times, tolerances, dimensions, dates. Never prose. Pad to equal digit count (070, not 70) and right-align numeric columns so data stacks like a timing tower.</p></div></div></div>
+
+| ROLE | FONT | USE FOR |
+| --- | --- | --- |
+| Title | Barlow Bold, 28pt | Cover-page team name |
+| Subtitle | Barlow Regular, 14pt | Cover-page tagline |
+| Heading 1 | Barlow Bold Italic, ALL CAPS, 15pt | Major section titles |
+| Heading 2 / 3 / 4 | Barlow SemiBold, title case, 13 / 12 / 11pt | Subsections and minor headings |
+| Body | Open Sans Regular / SemiBold, 10.5pt min | Paragraphs, tables, captions |
+| Caption / label | Open Sans SemiBold, 10.5pt | Figure captions, table labels, footers |
+| Display | Barlow Condensed Bold Italic, CAPS, 36pt+ | Cover titles, divider slides, banners, shirt backs |
+| Figures | Roboto Mono Regular / Bold, tabular | Scores, times, measurements, dates — never prose |
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Document Readability Floor: 10.5pt</strong> No text on any team material is set below 10.5pt.</p><p><strong>Slides Readability Floor: 12 pt</strong> at 1920×1080.</p></div></div></div>
+
+## 7 · Layout Patterns
+
+Each pattern is shown with a real example. Drop a screenshot from the current portfolio or Slides template into each frame so the written rule and the actual artifact stay in sync.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Callout rails</h4><p>Light Grey #F2F2F2 panel, 4px rail on the left, 12/14px padding, Barlow SemiBold lead line. The rail color carries the meaning and is the only thing that varies: <strong>True Red for a rule or a correction</strong> — something you must comply with or stop doing — and <strong>Light Teal for context</strong> — rationale, background, or what changed. 44</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Nothing below 10.5pt</strong> A rule. Red rail.</p></div></div></div><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Why Barlow, not Univers</strong> Context. Teal rail.</p></div></div></div></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Section header band</h4><p>A full-width red (textured) band across the top of a page or slide, heading set below it in red or white Barlow.</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p>Example: section header band — insert screenshot</p></div></div></div></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Footer bar</h4><p>Plain white, black text throughout: 2713 mark (black) left, document title centered, page number at lower right.</p></div><div class="source-layout-cell"></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Callout bubble</h4><p>A rounded red shape for a fun fact, stat, or side note — bold white Barlow label, white Open Sans body underneath. Typically no more than one per page or slide.</p></div><div class="source-layout-cell"></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Status chiclet</h4><p>A short status tag set inline in running text or a table cell: Light Teal #5FC7BA ground, Charcoal #1C1C1C text, Barlow Bold, caps, 3/8px padding, square corners.</p><p>The teal chiclet marks an open item; a Cool Grey 7 chiclet with Charcoal text marks a closed or archived one.</p></div><div class="source-layout-cell"><p><strong>_</strong><strong>NEEDS INPUT</strong><strong>_</strong>     <strong></strong></p><p><strong>_</strong><strong>CLOSED</strong><strong>_</strong> <strong></strong></p></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Angled Cut Section Header</h4><p>The angled edge is <strong>10° from the nearest axis, leaning right</strong> — the exact italic slant of our own 2713 mark. Do not mirror. Use it on cover cuts, divider bands, and the top edge of footer blocks.</p></div><div class="source-layout-cell"></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Sponsor board</h4><p>Sponsor band: charcoal background, two tiers, <strong>equal optical height within a tier</strong> — not equal width — and even gaps. Every logo in its white or single-color version so no sponsor's brand color fights ours. Remove drop shadows or glows sponsors sometimes supply.</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong>OUR PARTNERS</strong></p><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p>Tier 1 logo</p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p>Tier 1 logo</p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p>Tier 1 logo</p></div></div></div></div></div></div></div></div></div>
+
+## 8 · Logo Usage
+
+We have four team marks, each supplied in red, black, white, and grey.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"></div><div class="source-layout-cell"></div></div><div class="source-layout-row"><div class="source-layout-cell"><p><strong>2713 Numeral Mark</strong></p><p>The primary logo for documents which will be used within <em>FIRST</em> facing applications. Our team number is the most recognizable piece of our branding in these situations.</p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Wing R Mark</strong></p><p>Two versions: <strong>double wing</strong> (shown) and <strong>single wing</strong> (left wing only). Double for centered placement, single when against an edge.</p></div></div></div>
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"></div><div class="source-layout-cell"></div></div><div class="source-layout-row"><div class="source-layout-cell"><p><strong>Wordmark, Horizontal</strong></p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Wordmark, Vertical</strong></p></div></div><div class="source-layout-row"><div class="source-layout-cell"><p>&quot;RED HAWK ROBOTICS&quot; with wings and the Melrose <strong>M</strong>. The formal signature — covers, banners, sponsor decks. Carries the district tie visually, so it needs no extra district mark. 
+<strong></strong></p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p>The full wordmark over the 2713 numerals. For <strong>square and vertical</strong> spaces the horizontal lockup can't fill — shirt backs, roll-up banners, pit signage, profile images. The numerals are set to the width of &quot;ROBOTICS&quot;.
+<strong></strong></p></div></div></div>
+
+Pairing rules:
+
+| BACKGROUND | USE THIS LOGO FILE |
+| --- | --- |
+| White or Light Grey #F2F2F2 | Red (preferred) or Black |
+| True Red, including textured red | White |
+| Charcoal or Black | White |
+| Busy photo | White or Black on a solid shape behind it — never straight on the photo |
+
+Don't recolor the logos outside the four supplied variants (red / black / white / charcoal).
+
+Don't stretch, skew, rotate, or add effects — no drop shadows, glows, or outlines.
+
+Don't place a colored logo on a low-contrast background, including on the texture itself. Always a flat color field.
+
+Don't recreate either mark by typesetting. Always use the supplied vector or image file.
+
+Don't tilt or rotate a mark.
+
+## 9 · Clear Space & Minimum Size
+
+The protected area is a depth of X on all four sides, where X = ½ H and H is the height of the mark’s own artwork — top of the tallest ink to the bottom of the lowest. Nothing enters that zone — no text, no photo edge, no rule, no other logo, no page trim. When two marks appear together, the gap between them is X of the taller mark, minimum.
+
+| MARK | ARTWORK HEIGHT H | X = ½ H |
+| --- | --- | --- |
+| 2713 numeral wordmark | 247 units | 124 units · ≈15% of mark width |
+| Lockup, Horizontal | 317 units | 159 units · ≈10% of mark width |
+| Lockup, Vertical | 584 units | 292 units · ≈19% of mark width |
+| Wing, double | 274 units | 137 units · ≈10% of mark width |
+
+In practice — a mark placed 100 px tall gets 50 px of protected area on all four sides, whichever mark it is. At 1 in tall, ½ in.
+
+Trim the file before measuring — a logo exported with transparent padding baked in reads a false H. The wing marks are the ones most likely to ship padded, so crop to the ink before you halve it.
+
+#### Minimum size
+
+| MARK | PRINT | SCREEN |
+| --- | --- | --- |
+| All three marks | 0.25 in cap height | 24 px cap height |
+| Stacked lockup | 1.9 in wide (0.71 in tall) | 180 px wide (68 px tall) |
+| Which gives, in practice | 2713 ≈ 0.86 in wide · lockup ≈ 1.22 in wide | 2713 ≈ 82 px · lockup ≈ 118 px |
+
+Cap height, not overall width — the district measures the distance from the top of the tallest letterform or numeral to its baseline. Width figures above are derived from our own vector proportions.
+
+The stacked lockup has its own, larger floor. Its numerals sit at 84% of the standalone 2713 mark, so measuring the whole artwork at 0.25 in would make the text too small. Setting a 1.9 in width ensures the numerals hit 0.25 in cap height.
+
+Below the minimum, use the 2713 mark alone.
+
+Embroidery has its own floor: fine detail closes up below roughly 2 in wide. For hats and left-chest placement, ask the vendor for a digitized version of the 2713 mark and approve a sew-out before the run.
+
+## 10 · Using the FIRST® Marks
+
+The FIRST marks belong to FIRST, their guidelines say the standards are strictly enforced, and we use them on a permission that is conditional. This section is a working summary of the parts we actually touch, current as of the [FIRST](https://www.firstinspires.org/hubfs/web/about/policy/first-brand-guidelines.pdf?hsLang=en) [Branding & Design Guidelines](https://www.firstinspires.org/hubfs/web/about/policy/first-brand-guidelines.pdf?hsLang=en) dated May 8, 2020. It is not a substitute for that document.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>The condition on our permission</strong></p><p>Registered teams may use the <em>FIRST</em> marks on material related to their team and their participation in the current season — t-shirts, buttons, stickers, social, video, websites — <strong>as long as team identification (our name or number) appears in conjunction with the logo or program name.</strong> A <em>FIRST</em> mark on a piece with no 2713 anywhere on it is outside the permission.</p></div></div></div>
+
+### Which mark, when
+
+Two different marks, and we use both — the choice is about what the piece is saying.
+
+| USE | WHERE | WHY |
+| --- | --- | --- |
+| FIRST® Robotics Competition program logo | Portfolios, sponsor decks, competition-facing material, anything naming the season | Names the actual program we compete in. This is our default. |
+| Plain FIRST® logo | Outreach, recruiting, community and donor material aimed at people outside the program | Reads as the organization and the mission rather than one competition. |
+
+Prefer the vertical (icon-over-type) format — their guidelines call it the preferred format whenever space allows. Use horizontal when the space is short and wide.
+
+Full-color on light, full-color reverse on dark. One-color versions only when a one-color print demands it, and only in black or white.
+
+Never on our background texture. Their guidelines prohibit placing the marks on busy or distracting backgrounds. Put the mark on flat white, flat black, or flat #BA0C2F.
+
+### Their clear space and minimum sizes
+
+FIRST defines the safety zone as the height and width of the "F" in the FIRST wordmark, on all four sides. Measure the F in the mark you are actually placing.
+
+| MARK AND FORMAT | DIGITAL | PRINT |
+| --- | --- | --- |
+| FIRST logo — horizontal | 30 px tall | 0.25 in tall |
+| FIRST logo — vertical | 60 px tall | 0.5 in tall |
+| FRC program logo — horizontal | 60 px tall | 0.5 in tall |
+| FRC program logo — vertical | 120 px tall | 1 in tall |
+
+Below the above limits, drop the logo and set type instead. For very small applications their guidance is to typeset FIRST® — or the program name, or firstinspires.org — in Roboto or Arial, Bold or Bold Italic, at the largest size that fits.
+
+### Our lockup with theirs
+
+This is the one arrangement in this section that is ours to define, because their guidelines forbid combining anything with their mark but say nothing about setting two separate marks side by side. The distinction matters: this is two marks sharing a line, not one combined logo. Nothing may touch, overlap, or share a container.
+
+Order — our full stacked lockup on the left, hairline rule, FIRST mark on the right. Use the full lockup rather than the bare 2713 mark whenever the space allows it.
+
+Divider — a 1 px (0.5 pt in print) vertical hairline in Cool Gray 7 (#9A989A), set to the height of the taller mark’s artwork plus a little.
+
+Gap — the space on each side of the rule is the larger of our X (½ H) and their F-width. On their side, their number always governs, so measure the F and use it if it is bigger.
+
+Relative size — match the two by optical weight, not bounding box: set their wordmark cap height level with our numerals.
+
+Vertical alignment — center the two on a shared horizontal axis.
+
+### Writing the names in text
+
+FIRST is always all caps and always italic, with no periods between the letters, in every instance in copy.
+
+Add a superscript ® on first use in a document — once in the heading or title, and once in body copy. Not on every mention after that.
+
+Don’t bold it unless the whole phrase around it is bold, as in a headline.
+
+No plurals or possessives. Not "FIRST’s mission" — write "the mission of FIRST."
+
+Program name in full on first use: FIRST® Robotics Competition. FRC is fine in internal shorthand and in tables like the ones above; write it out in anything a sponsor or judge reads.
+
+Never
+
+Never add our name or number to their logo.
+
+Never recolor, rotate, skew, crop, redraw, or animate their marks, or scale the axes independently. Use the supplied file as provided.
+
+Never put a box, border, badge, or containing shape around their mark.
+
+Never use the triangle-circle-square icon or the FIRST wordmark on its own unless a complete vertical or horizontal logo appears elsewhere in the same material. Same rule for the FRC logotype version — it needs a FIRST icon nearby.
+
+Never set the acronym line — "For Inspiration & Recognition of Science & Technology" — as loose type. Use a supplied lockup.
+
+Never rebuild their mark by tracing, screenshotting, or pulling it off a web page. Request the real files.
+
+### Files and the legal line
+
+Official artwork and the current guidelines: [firstinspires.org/brand/logos-guidelines](https://www.firstinspires.org/brand/logos-guidelines). Additional formats and lockups by request to marketing@firstinspires.org — allow five business days.
+
+FIRST Logo files   0.8_Sponsor Logos > ​​FIRST Logos
+
+## 11 · Templates
+
+Start from a template every time. It’s the fastest and easiest way to stay on brand — the fonts, colors, textures, and layout patterns are already built in. Make a copy; never edit the template itself.
+
+| TEMPLATE | USE FOR | LINK |
+| --- | --- | --- |
+| Team Slides template | Sponsor decks, presentations, outreach | _NEEDS INPUT: PASTE URL_ |
+| Team Doc template | Portfolios, reports, letters | _NEEDS INPUT: PASTE URL_ |
+| TBD |  |  |
+| TBD |  |  |
+| Social graphic template | Instagram posts and stories | _NEEDS INPUT: PASTE URL_ |
+| Sponsor thank-you letter | Fundraising correspondence | NEEDS INPUT: PASTE URL_ |
+
+## 12 · Working in Google Workspace
+
+Team members should be able to design and write functional documents without access to Canva or Adobe Suite, but some of our branding suite requires adjusting settings in your Drive file to use the fonts, colors, and textures. Follow these steps towards the solution - no shortcuts!
+
+For portfolios, flyers, and other heavily designed documentation, team members should use their Canva account and share their designs with the Red Hawk Robotics Canva Team.
+
+| ELEMENT | IN SLIDES | IN DOCS |
+| --- | --- | --- |
+| Fonts | Barlow and Open Sans are added via More fonts once per account, then set in the template. Both are already the template defaults. |  |
+| Palette | Set the seven colors as Theme colors in Slide → Edit theme. They then appear in every color picker in the file. | Docs has no theme colors. Add each hex once under Custom — it sticks in your recents. Work from a copy of the template so they're already there. |
+| Texture panels | Use the widescreen PNG as the layout background in Edit theme, so it applies to every slide of that layout. | Docs page color is solid only. Insert the portrait PNG as an image, set wrap to Behind text. |
+| Footer bar | In the theme master, with slide numbers via Insert → Slide numbers. | Docs' native footer, page number via Insert → Page numbers. Never typed by hand. |
+| Callout bubble | A rounded rectangle shape, red fill, no outline. | Docs has no rounded shapes in the body — use Insert → Drawing. |
+| Headings | Use the real heading styles (Heading 1–4), not manually bolded body text — they drive the outline, navigation, and any exported PDF's bookmarks. |  |
+
+Share native files or PDFs, don't export as editable. Send external stakeholders a PDF (File → Download → PDF) or a view-only link. Never send a .pptx or .docx — Barlow and Open Sans fonts will substitute on the recipient's machine and the layout breaks.
+
+Everything lives in the team Red Hawk Google Shared Drive, not a personal Drive, so it survives graduation. A file owned by a departing senior is a file we lose.
+
+## 13 · Source Files
+
+Located in 0_Templates and Brand Assets 🟩 parent folder:
+
+Logo variants —  0.0_Logos
+
+Fonts are available from [Google Fonts](https://fonts.google.com/) and saved — 0.1_Fonts
+
+Background textures, both variants, both orientations — 0.2_Textures
+
+Docs and Slides templates including purpose built templates  —  0.3_Templates
+
+Sponsor Logos  —   0.8_Sponsor Logos
+
+District's original brand guide PDF, for anything not covered here — 0.9_Reference Materials
+
+## 14 · Owners & Open Items
+
+Every unresolved item has one owner and one date. Review this table at the start of each build season.
+
+| ITEM | OWNER | DUE |
+| --- | --- | --- |
+| Record the thread brand and number from the first apparel order, and add it to §3 | Apparel lead | First order of the season |
+| Add 10° panel band images to /Textures so Docs users can insert the angled cut | Media & Outreach lead | Before kickoff 2027 |
+| Delete the old fill-less SVGs from /Logos so nobody grabs one by mistake | Brand Owner | This week |
+| Fill the layout-pattern example frames in §7 with real screenshots from the portfolio | Media & Outreach lead | This week |
+| Paste the four template URLs into §10 | Brand Owner | This week |
+| Name the Brand Owner in §1 and in this table | Lead mentor | This week |

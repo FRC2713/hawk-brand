@@ -1,0 +1,14 @@
+{
+  "name": "hawk-brand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Red Hawk Robotics brand guide, original assets, and agent reference",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "npm run build && python3 -m http.server 4321 --directory dist"
+  },
+  "devDependencies": { "marked": "18.4.0" }
+}

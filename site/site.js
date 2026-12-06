@@ -1,0 +1,37 @@
+const search = document.querySelector('#search');
+const sections = [...document.querySelectorAll('.guide-section')];
+const navLinks = [...document.querySelectorAll('.sidebar nav a')];
+document.querySelector('#search-box').hidden = false;
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  let count = 0;
+  for (const section of sections) {
+    const match = section.textContent.toLowerCase().includes(query);
+    section.hidden = !match;
+    if (match) count++;
+    navLinks.find(link => link.hash === '#' + section.id).hidden = !match;
+  }
+  document.querySelector('#no-results').hidden = count > 0;
+  document.querySelector('#search-status').textContent = query ? `${count} matching section${count === 1 ? '' : 's'}` : '';
+});
+window.addEventListener('hashchange', () => {
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (target?.hidden && search.value) {
+    search.value = '';
+    search.dispatchEvent(new Event('input'));
+    target.scrollIntoView();
+  }
+});
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+    if (!visible) return;
+    for (const link of navLinks) {
+      if (link.hash === '#' + visible.target.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }, {rootMargin:'-90px 0px -65% 0px'});
+  sections.forEach(s => observer.observe(s));
+}

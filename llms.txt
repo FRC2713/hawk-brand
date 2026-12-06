@@ -1,0 +1,13 @@
+# Hawk brand
+
+> Red Hawk Robotics, Team 2713. Working brand reference compiled from the team's September 2026 guide, retrieved December 6, 2026.
+
+- [Agent instructions](https://frc2713.github.io/hawk-brand/agents/hawk-apps.md): Read before UI, theme, asset, chart, or copy changes in Hawk apps.
+- [Current brand updates](https://frc2713.github.io/hawk-brand/brand/updates.md): SF Sports Night for titles and major headings, per the user on December 6, 2026.
+- [Complete brand guide](https://frc2713.github.io/hawk-brand/BRAND.md): Policy, production specs, logo rules, Workspace, sources, and unresolved items.
+- [Structured tokens](https://frc2713.github.io/hawk-brand/brand/tokens.json): Exact palette, font roles, geometry, minimum sizes, and explicitly unverified values.
+- [CSS tokens](https://frc2713.github.io/hawk-brand/brand/tokens.css): Generated CSS custom properties and local font declarations.
+- [Asset manifest](https://frc2713.github.io/hawk-brand/assets/manifest.json): Original asset paths, Drive provenance, hashes, and SVG audit.
+- [Source snapshot](https://frc2713.github.io/hawk-brand/sources/brand-quick-reference.md): Archival text and tables.
+- [Source provenance](https://frc2713.github.io/hawk-brand/sources/provenance.json): Source revision, retrieval dates, and compilation decisions.
+- [Repository](https://github.com/FRC2713/hawk-brand): Pin a commit SHA when consuming assets or rules. App workflow rules stay in the app.
