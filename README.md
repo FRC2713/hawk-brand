@@ -4,7 +4,7 @@ The shared brand reference for Red Hawk Robotics, Team 2713 in Melrose, Massachu
 
 **[Browse the brand guide](https://frc2713.github.io/hawk-brand/)** · [Read the full guide](BRAND.md) · [Start here, agents](agents/hawk-apps.md)
 
-The static site explains the visual system and offers original logos, textures, fonts, color tokens, and accessible examples. It preserves the wording of the team's September 2026 working Brand Quick Reference, retrieved December 6, 2026. The requested SF Sports Night title and major-heading update is recorded separately in brand/updates.md. Source wording, compilation decisions, unknowns, and asset provenance are retained in the repository. Internal Drive/template links and file IDs are omitted from public files.
+The static site explains the visual system and offers original logos, textures, fonts, color tokens, and accessible examples. It preserves the wording of the team's September 2026 working Brand Quick Reference, retrieved December 6, 2026. Typography updates and compilation decisions are recorded separately in brand/updates.md. Source wording, compilation decisions, unknowns, and asset provenance are retained in the repository. Internal Drive/template links and file IDs are omitted from public files.
 
 ## Use in a Hawk app
 

@@ -13,7 +13,7 @@
     },
     {
       "topic": "Typography update",
-      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06. This update is recorded separately in brand/updates.md. The source document typography wording is preserved."
+      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06, then reversed that override on 2026-12-07 to use Barlow for headings and titles (and Barlow Condensed for display) for better readability and Google Docs compatibility. Both decisions are recorded in brand/updates.md. The source document typography wording is preserved."
     }
   ],
   "fonts": {

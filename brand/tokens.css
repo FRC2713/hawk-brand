@@ -8,7 +8,6 @@
 @font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('../assets/fonts/open-sans-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Roboto Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/fonts/roboto-mono-latin-400-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Roboto Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('../assets/fonts/roboto-mono-latin-700-normal.woff2') format('woff2'); }
-@font-face { font-family: 'SF Sports Night'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/fonts/sf-sports-night.ttf') format('truetype'); }
 :root {
   --hawk-true-red: #BA0C2F;
   --hawk-tone-red: #C91F43;
@@ -19,8 +18,8 @@
   --hawk-white: #FFFFFF;
   --hawk-light-teal: #5FC7BA;
   --hawk-font-heading: 'Barlow', Arial, sans-serif;
-  --hawk-font-major-heading: 'SF Sports Night', 'Barlow', Arial, sans-serif;
-  --hawk-font-display: 'SF Sports Night', 'Barlow Condensed', Arial, sans-serif;
+  --hawk-font-major-heading: 'Barlow', Arial, sans-serif;
+  --hawk-font-display: 'Barlow Condensed', 'Barlow', Arial, sans-serif;
   --hawk-font-body: 'Open Sans', Arial, sans-serif;
   --hawk-font-figures: 'Roboto Mono', monospace;
   --hawk-cut-angle: 10deg;
