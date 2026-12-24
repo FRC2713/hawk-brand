@@ -238,7 +238,7 @@
   "Document Readability Floor: 10.5pt No text on any team material is set below 10.5pt. Slides Readability Floor: 12 pt at 1920×1080.",
   "7 · Layout Patterns",
   "Each pattern is shown with a real example. Drop a screenshot from the current portfolio or Slides template into each frame so the written rule and the actual artifact stay in sync.",
-  "Callout rails Light Grey #F2F2F2 panel, 4px rail on the left, 12/14px padding, Barlow SemiBold lead line. The rail color carries the meaning and is the only thing that varies: True Red for a rule or a correction — something you must comply with or stop doing — and Clear Sky for context — rationale, background, or what changed. 44",
+  "Callout rails Light Grey #F2F2F2 panel, 4px rail on the left, 12/14px padding, Barlow SemiBold lead line. The rail color carries the meaning and is the only thing that varies: True Red for a rule or a correction — something you must comply with or stop doing — and Clear Sky for context — rationale, background, or what changed.",
   "Nothing below 10.5pt A rule. Red rail. Why Barlow, not Univers Context. Clear Sky rail.",
   "Section header band A full-width red (textured) band across the top of a page or slide, heading set below it in red or white Barlow.",
   "Example screenshot: not set yet",

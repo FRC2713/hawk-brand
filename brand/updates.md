@@ -11,6 +11,7 @@ The guide now follows "Red Hawk Robotics 2713 - Brand Reference" (in progress, D
 - **SF Sports Night:** the source now limits it to hand-designed Canva pieces: "Never web, apps or Google files. Default: Barlow." The user confirmed this on December 24, 2026. This narrows the December 7 entry below, which allowed it for any collateral built outside Google Workspace. One exception, approved by the user the same day: the brand site's typography table shows the font's own name in it. The font's license is now included as `assets/fonts/sf-sports-night-LICENSE.pdf`.
 - **Minimum sizes:** the user confirmed on December 24, 2026 that the general minimums stay at 0.25 in and 24 px cap height, and 1.9 in and 180 px wide for the stacked lockup. A same-day source edit had scaled them all down while resizing the template footer mark. The user asked for a footer-only exception instead: the 2713 mark in the template footer bar can be 0.15 in tall. The source document §9 was corrected to match the same day.
 - Charcoal SVGs are added for all five artwork files, as listed in the source's §8.
+- **Callout rails (§7):** a stray "44" at the end of the source text is removed, as the user asked on December 24, 2026.
 - **z_OLD folder:** the folder of retired logo files was deleted from Drive, so the user asked on December 24, 2026 to drop the §8 sentence about it here. The source document still has it.
 
 ### Page layout, same day
