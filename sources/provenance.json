@@ -40,14 +40,14 @@
       }
     }
   },
-  "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Five charcoal SVG logos retrieved on 2026-12-24. Internal links and file IDs omitted by user request.",
+  "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Five charcoal SVG logos retrieved on 2026-12-24.",
   "officialReferenceCheck": {
     "url": "https://www.firstinspires.org/brand/logos-guidelines",
     "checked": "2026-12-06",
     "scope": "Confirmed official entry point links branding guidelines, IP policy, and logo downloads. The dated team summary was not replaced with a claim of current authorization."
   },
   "publication": {
-    "internalLinks": "Removed from public source, snapshots, manifest, site, and local root commit before publication, as requested 2026-12-06."
+    "internalLinks": "Google Drive and template links were left out from 2026-12-06 and added on 2026-12-24, both as the user requested. Access is controlled by Google sharing settings."
   },
   "previousSource": {
     "title": "Red Hawk Robotics 2713 - Brand Quick Reference.docx",
