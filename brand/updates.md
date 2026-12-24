@@ -7,15 +7,21 @@ These updates are separate from the original document text in BRAND.md.
 The guide now follows "Red Hawk Robotics 2713 - Brand Reference" (in progress, December 2026). It is a different file from the September 2026 "Brand Quick Reference" this repository used before, not a new revision of it. The September snapshot is retired and remains in git history.
 
 - **Breaking token change:** the color key `light-teal` is now `clear-sky`, so `--hawk-light-teal` is now `--hawk-clear-sky` (#5FC7BA to #35B7EA). There is no alias. Apps that use the old name must be edited when they update.
-- **Heading fonts:** `--hawk-font-major-heading` is now Barlow and `--hawk-font-display` is now Barlow Condensed. Both were SF Sports Night. Major headings are Bold Italic, so apps that set weight 400 for SF Sports Night should set 700.
-- In tokens.json, `typography.display` now holds the source display rule, with a 36 pt minimum. The separate `sourceDisplay` entry is removed.
+- **Display text:** Barlow Condensed now starts at 36 pt (was 20 pt), for slides and print only, never in Docs.
+- **SF Sports Night:** the source now limits it to hand-designed Canva pieces: "Never web, apps or Google files. Default: Barlow." The user confirmed this on December 24, 2026. This narrows the December 7 entry below, which allowed it for any collateral built outside Google Workspace.
 - Charcoal SVGs are added for all five artwork files, as listed in the source's §8.
 
-## December 6, 2026: SF Sports Night (retired December 24, 2026)
+## December 7, 2026: Switch headings back to Barlow
 
-The user requested: "add SF Sports Night for major headings and titles". The brand site and tokens used it for titles and major headings until December 24, 2026.
+The user requested switching headings and titles off SF Sports Night and back to Barlow, citing lower readability for default headings and the fact that SF Sports Night is not available in Google Docs.
 
-The December 2026 source limits SF Sports Night to hand-designed Canva pieces: "Never web, apps or Google files. Default: Barlow." The user confirmed on December 24, 2026 that headings use Barlow and that SF Sports Night is only for limited artistic use in design-forward Canva documents.
+Use Barlow for titles and headings in the brand site and Hawk apps: Bold for cover titles, Bold Italic uppercase for major section headings, and SemiBold for subsections and table headers. Use Barlow Condensed Bold Italic uppercase for large display statements. Open Sans remains the body face, and Roboto Mono remains for numeric figures.
+
+This supersedes the December 6, 2026 SF Sports Night heading override below. SF Sports Night remains optional only for portfolios and design-forward collateral built outside Google Workspace, as noted in BRAND.md.
+
+## December 6, 2026: SF Sports Night (superseded)
+
+The user requested: "add SF Sports Night for major headings and titles". The brand site and tokens used it for titles and major headings until the December 7 decision above.
 
 The font file came from the user's QRScout project. It stays in assets/fonts for that Canva use, but tokens.css no longer loads it. It retains its original copyright and author terms; it is not covered by the bundled Google Fonts licenses.
 

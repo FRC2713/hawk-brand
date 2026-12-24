@@ -17,7 +17,7 @@
     },
     {
       "topic": "Typography update",
-      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06. Retired 2026-12-24: the new source limits it to hand-designed Canva pieces, and the user confirmed Barlow for headings."
+      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06, then reversed that override on 2026-12-07 to use Barlow for headings and titles (and Barlow Condensed for display) for better readability and Google Docs compatibility. The December 2026 source, retrieved 2026-12-24, further limits SF Sports Night to hand-designed Canva pieces, which the user confirmed. All decisions are recorded in brand/updates.md."
     },
     {
       "topic": "Clear Sky token",
