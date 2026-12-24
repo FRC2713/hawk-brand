@@ -2,7 +2,15 @@
 
 These updates are separate from the original document text in BRAND.md.
 
-## December 6, 2026: SF Sports Night
+## December 7, 2026: Switch headings back to Barlow
+
+The user requested switching headings and titles off SF Sports Night and back to Barlow, citing lower readability for default headings and the fact that SF Sports Night is not available in Google Docs.
+
+Use Barlow for titles and headings in the brand site and Hawk apps: Bold for cover titles, Bold Italic uppercase for major section headings, and SemiBold for subsections and table headers. Use Barlow Condensed Bold Italic uppercase for large display statements. Open Sans remains the body face, and Roboto Mono remains for numeric figures.
+
+This supersedes the December 6, 2026 SF Sports Night heading override below. SF Sports Night remains optional only for portfolios and design-forward collateral built outside Google Workspace, as noted in BRAND.md.
+
+## December 6, 2026: SF Sports Night (superseded)
 
 The user requested: "add SF Sports Night for major headings and titles".
 
