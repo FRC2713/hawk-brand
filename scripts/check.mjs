@@ -18,7 +18,8 @@ for (const paragraph of sourceParagraphs) assert(foldedIntoCards.has(paragraph)|
 assert.equal((html.match(/class="guide-section"/g)||[]).length,13,'Keep all thirteen source sections');
 for (const file of await readdir('dist',{recursive:true})) {
  if (!/\.(?:html|md|txt|json|css|js|svg)$/.test(file)) continue;
- assert(!/(?:docs|drive)\.google\.com/i.test(await readFile(`dist/${file}`,'utf8')),`Internal link in public file: ${file}`);
+ // Team links are fine to publish, because Google controls who can open them. Keep them free of account and tracking details.
+ for (const [url] of (await readFile(`dist/${file}`,'utf8')).matchAll(/https?:\/\/(?:docs|drive)\.google\.com[^\s"')<>`]*/g)) assert(/^https:\/\/(?:drive\.google\.com\/drive\/folders\/[\w-]+|docs\.google\.com\/(?:document|presentation|spreadsheets|forms)\/d\/[\w-]+\/preview)$/.test(url),`Use a plain folder link or a /preview file link in ${file}: ${url}`);
 }
 const visibleHexValues=html.replace(/<[^>]*>/g,' ').match(/#[0-9a-fA-F]{6}\b/g)||[];
 assert(visibleHexValues.length>0,'Expected HEX values in the source guide');

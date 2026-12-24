@@ -4,7 +4,7 @@ The shared brand reference for Red Hawk Robotics, Team 2713 in Melrose, Massachu
 
 **[Browse the brand guide](https://frc2713.github.io/hawk-brand/)** · [Read the full guide](BRAND.md) · [Start here, agents](agents/hawk-apps.md)
 
-The static site explains the visual system and offers original logos, textures, fonts, color tokens, and accessible examples. It preserves the wording of the team's working Brand Reference (in progress, December 2026), retrieved December 24, 2026. Dated changes and compilation notes are recorded separately in brand/updates.md. Source wording, compilation decisions, unknowns, and asset provenance are retained in the repository. Internal Drive/template links and file IDs are omitted from public files.
+The static site explains the visual system and offers original logos, textures, fonts, color tokens, and accessible examples. BRAND.md is the team's single source of truth for the brand. It started from the team's Google Doc, Brand Reference (in progress, December 2026), retrieved December 24, 2026. Dated changes and compilation notes are recorded separately in brand/updates.md. Source wording, compilation decisions, unknowns, and asset provenance are retained in the repository. Google Drive and template links are included and open only for people those files are shared with.
 
 ## Use in a Hawk app
 

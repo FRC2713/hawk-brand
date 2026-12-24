@@ -89,7 +89,7 @@ Our red panels aren't flat — they carry a subtle tone-on-tone pattern made fro
 
 - **Always built from our own marks (wing or 2713)** — never a generic pattern or stock texture.
 - **Tint stays subtle:** one Tone Red on True Red, at full opacity, never a third color.
-- **Ready-made backgrounds** live in 0.2_Textures : both variants, widescreen and portrait.
+- **Ready-made backgrounds** live in [0.2_Textures](https://drive.google.com/drive/folders/1FCyLNe5MqBVZt2pYRhP2Ko3jaoJMcNbn) : both variants, widescreen and portrait.
 - **Variant A's marks sit flush to opposite corners** — touching the edges, never cropped by them — and the middle is empty. That empty diagonal is where the title goes — don't fill it with a second element.
 
 ## 6 · Typography
@@ -104,7 +104,7 @@ Our red panels aren't flat — they carry a subtle tone-on-tone pattern made fro
 | **Barlow Condensed** | ***Bold Italic*** | Display on slides and print only, 36 pt and up | Google Fonts — add via *More fonts* |
 | **Open Sans** | Normal, Semi Bold | Body copy, captions, table cells | Built into Docs and Slides |
 | **Roboto Mono** | Normal, Bold | Numbers only: scores, times, dimensions — tabular figures | Built into Docs and Slides |
-| **SF Sports Night** |  | Design-forward Hand-designed Canva pieces only (posters, portfolios). Never web, apps or Google files. Default: Barlow. | Not available for Google Products, Install from 0.1_Fonts |
+| **SF Sports Night** |  | Design-forward Hand-designed Canva pieces only (posters, portfolios). Never web, apps or Google files. Default: Barlow. | Not available for Google Products, Install from [0.1_Fonts](https://drive.google.com/drive/folders/1O6EEWGztV3HkmdRaMtwEqu4_TsxPx0wM) |
 | Univers<br>(district font) | — | Not used — licensed, unavailable in Google Workspace | Substituted by Barlow / Open Sans |
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong><em>BUILT TO COMPETE</em></strong></p><p><strong>Barlow Condensed Bold Italic, caps, 36 pt+.</strong> Divider slides, big numbers, banners, shirt backs. Never in Docs. Below 36 pt it stops reading as display and starts competing with Heading 1, which stays uncondensed.</p></div><div class="source-layout-cell"><p><strong>6.1</strong><strong>s</strong> <strong>· 115 · 98.6</strong><strong>%</strong></p><p><strong>Roboto Mono for figures only</strong> — scores, cycle times, tolerances, dimensions, dates. Never prose. Pad to equal digit count (070, not 70) and right-align numeric columns so data stacks like a timing tower.</p></div></div></div>
@@ -169,7 +169,7 @@ Pairing rules:
 
 ### Logo files
 
-Use the files at the top of 0.0_Logos. Each name below comes as a PNG and an SVG. Replace [color] with red, black, white, grey or charcoal, for example wing-double-white.svg.
+Use the files at the top of [0.0_Logos](https://drive.google.com/drive/folders/1lstp4AtVu2wvspR0g0_SdS4uL_KSES3o). Each name below comes as a PNG and an SVG. Replace [color] with red, black, white, grey or charcoal, for example wing-double-white.svg.
 
 | MARK | FILE NAME | COLORS |
 | --- | --- | --- |
@@ -270,7 +270,7 @@ This is the one arrangement in this section that is ours to define, because thei
 ### Files and the legal line
 
 - Official artwork and the current guidelines: [firstinspires.org/brand/logos-guidelines](https://www.firstinspires.org/brand/logos-guidelines). Additional formats and lockups by request to **marketing@firstinspires.org** — allow five business days.
-- *FIRST* Logo files  0.8_Sponsor Logos > FIRST Logos
+- *FIRST* Logo files  [0.8_Sponsor Logos](https://drive.google.com/drive/folders/1OF1JCrI-oj_85KoJ6td12qorKE_chFxe) > [FIRST Logos](https://drive.google.com/drive/folders/1uiGqx4GCFQNqGAif_UCF-jRcc9IN5Ry1)
 
 ## 11 · Templates
 
@@ -278,26 +278,28 @@ Start every new team file from a template. It’s the fastest and easiest way to
 
 ### Start a new file from a template
 
-1. In the Red Hawk shared drive, open the folder where the new file belongs.
+1. In the [Red Hawk shared drive](https://drive.google.com/drive/folders/0AFmmqHBda-h8Uk9PVA), open the folder where the new file belongs.
 2. Click **New**, point to **Google Docs**, **Sheets**, **Slides** or **Forms**, and choose **From a template**.
 3. In the gallery, open the **Red Hawk Robotics** section and pick a template. This makes a new file that’s yours to edit.
-4. Rename the file. If it opened in My Drive, move it to the right folder in the Red Hawk shared drive.
+4. Rename the file. **If it opened in My Drive, move it to the right folder in the Red Hawk shared drive.**
 
 <div class="source-layout"><div class="source-layout-row callout-rail callout-rule"><div class="source-layout-cell"><p><strong>Never edit or copy the originals.</strong> The files in 0.3_Templates are the live gallery templates, so a change there changes everyone’s starting point. Leave a comment on the original to suggest a change.</p></div></div></div>
 
+The links below are previews, to help you pick a template. To make your own file, use the steps above so it lands in the shared drive.
+
 | TEMPLATE | USE FOR |
 | --- | --- |
-| RHR Team Slides Template | Sponsor decks, presentations, outreach and meeting slides. 16 ready layouts. |
-| Red Hawk Rumble Slides Template | Event-day slides for the Red Hawk Rumble FLL event. Check the award list each season. |
-| TEMPLATE: Blank Doc | Any team document that doesn’t fit another template, like plans, notes and reports. |
-| TEMPLATE: White Paper | Technical write-ups: design decisions, test results and mechanism deep dives. |
-| TEMPLATE: SOP | Step-by-step procedures. Save a named version for each release. |
-| TEMPLATE: Thank You Note | Thank-you letters to sponsors, donors and volunteers. |
-| TEMPLATE: Donation Receipt | Tax receipts for donations, sent by the treasurer. |
-| TEMPLATE: List Sheet | Grant trackers, inventories, budgets and other lists. To-do lists go in Slack Lists, and personal info stays out of sheets. |
-| TEMPLATE: Reimbursement | Expense reimbursement requests, following SOP: Get Reimbursed for an Expense. |
-| TEMPLATE: Sign-up Form | Event and activity sign-ups for students and mentors. |
-| TEMPLATE: Blank Form | Any other team form. |
+| [RHR Team Slides Template](https://docs.google.com/presentation/d/1UbvSYL1oRb8SI5z1X3aEBaP0qgCUz1IZ88P14AaFXEU/preview) | Sponsor decks, presentations, outreach and meeting slides. 16 ready layouts. |
+| [Red Hawk Rumble Slides Template](https://docs.google.com/presentation/d/1CZ5tkWb7E0dckpmF_-513hXTlgeABJeIyrEfsMj0ClE/preview) | Event-day slides for the Red Hawk Rumble FLL event. Check the award list each season. |
+| [TEMPLATE: Blank Doc](https://docs.google.com/document/d/1Qag862R7qvic5se3mIWWtX73HAyJOn_x0u4QjDLVETI/preview) | Any team document that doesn’t fit another template, like plans, notes and reports. |
+| [TEMPLATE: White Paper](https://docs.google.com/document/d/1M8liZToeOo4ps0ep7tRTP8FZKQpLsJI7y4z-LP8gUPA/preview) | Technical write-ups: design decisions, test results and mechanism deep dives. |
+| [TEMPLATE: SOP](https://docs.google.com/document/d/1PL1qgPPjr4TGXVUT50nR-kW51Bk_tXmuxcjxpe2PkzM/preview) | Step-by-step procedures. Save a named version for each release. |
+| [TEMPLATE: Thank You Note](https://docs.google.com/document/d/1ZoB5AmzqLbrigDeU5N5WCsXFm5YgLpw4UFTXU1OEXe8/preview) | Thank-you letters to sponsors, donors and volunteers. |
+| [TEMPLATE: Donation Receipt](https://docs.google.com/document/d/1xQbW5uWx8pk2TJmsXr181Ga-w5deSOgZy6r3F7ZujRI/preview) | Tax receipts for donations, sent by the treasurer. |
+| [TEMPLATE: List Sheet](https://docs.google.com/spreadsheets/d/17B-KzPukbQMexRrSJW0Rg8r22wGWTVKEaE0lCEmszjE/preview) | Grant trackers, inventories, budgets and other lists. To-do lists go in Slack Lists, and personal info stays out of sheets. |
+| [TEMPLATE: Reimbursement](https://docs.google.com/spreadsheets/d/1ugVKEiv4gmSNX1-ZsVy7X3xKAxxhuYwofy_4Zp91c3o/preview) | Expense reimbursement requests, following [SOP: Get Reimbursed for an Expense](https://docs.google.com/document/d/1YclFs1r1srS9ygOR3tGRdkfaxJyeK7SbPiitJOXNQjQ/preview). |
+| [TEMPLATE: Sign-up Form](https://docs.google.com/forms/d/1sBKt3jb1c3Xj1RwVqTLnJ1ocMzHtfNQUmiWQXPi3GY8/preview) | Event and activity sign-ups for students and mentors. |
+| [TEMPLATE: Blank Form](https://docs.google.com/forms/d/1mihxz9_4-x5kPEb5V9lsdUgcgySzh8UhOfvKZGTMlwA/preview) | Any other team form. |
 
 ## 12 · Working in Google Workspace
 
@@ -319,11 +321,11 @@ For portfolios, flyers, and other heavily designed documentation, team members s
 
 ## 13 · Source Files
 
-Located in 0_Templates and Brand Assets 🟩 parent folder:
+Located in [0_Templates and Brand Assets 🟩](https://drive.google.com/drive/folders/1OKC-SuJtTiGGFBHTh5ZwtVQvNPG2uItB) parent folder:
 
-- Logo variants —  0.0_Logos
-- Fonts are available from [Google Fonts](https://fonts.google.com/) and saved —  0.1_Fonts
-- Background textures, both variants, both orientations — 0.2_Textures
-- Docs and Slides templates including purpose built templates  — 0.3_Templates
-- Sponsor Logos  —  0.8_Sponsor Logos
-- District's original brand guide PDF, for anything not covered here — 0.9_Reference Materials
+- Logo variants —  [0.0_Logos](https://drive.google.com/drive/folders/1lstp4AtVu2wvspR0g0_SdS4uL_KSES3o)
+- Fonts are available from [Google Fonts](https://fonts.google.com/) and saved —  [0.1_Fonts](https://drive.google.com/drive/folders/1O6EEWGztV3HkmdRaMtwEqu4_TsxPx0wM)
+- Background textures, both variants, both orientations — [0.2_Textures](https://drive.google.com/drive/folders/1FCyLNe5MqBVZt2pYRhP2Ko3jaoJMcNbn)
+- Docs and Slides templates including purpose built templates  — [0.3_Templates](https://drive.google.com/drive/folders/1WgK4BZVUvsHQ5T1SRA70-DBgcpH7mzRv)
+- Sponsor Logos  —  [0.8_Sponsor Logos](https://drive.google.com/drive/folders/1OF1JCrI-oj_85KoJ6td12qorKE_chFxe)
+- District's original brand guide PDF, for anything not covered here — [0.9_Reference Materials](https://drive.google.com/drive/folders/1yRc2hUuv6EHSNzhBf6EXe_fP0JL5KRHq)

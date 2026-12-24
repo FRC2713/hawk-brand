@@ -86,7 +86,7 @@ function fontTable(body) {
   if(!special) throw new Error('BRAND.md layout changed: SF Sports Night row');
   // The one live use of SF Sports Night: its own name in this table. The source limits the font to hand-designed Canva pieces.
   rows.push(`<tr><td><strong>Special pieces</strong></td><td class="sf-sports-night-sample"><strong>SF Sports Night</strong></td><td class="size">—</td><td>${special[2]}</td></tr>`);
-  const merged=`<table><thead><tr><th>USE</th><th>FONT</th><th>SIZE</th><th>WHERE IT GOES</th></tr></thead><tbody>${rows.join('')}</tbody></table>\n\n<p>Table headers also use Barlow.</p>\n\n<p><strong>Where to get them:</strong> add Barlow and Barlow Condensed via <em>More fonts</em> in Google Docs or Slides. Open Sans and Roboto Mono are built in. Install SF Sports Night from 0.1_Fonts.</p>\n\n`;
+  const merged=`<table><thead><tr><th>USE</th><th>FONT</th><th>SIZE</th><th>WHERE IT GOES</th></tr></thead><tbody>${rows.join('')}</tbody></table>\n\n<p>Table headers also use Barlow.</p>\n\n<p><strong>Where to get them:</strong> add Barlow and Barlow Condensed via <em>More fonts</em> in Google Docs or Slides. Open Sans and Roboto Mono are built in. Install SF Sports Night from <a href="https://drive.google.com/drive/folders/1O6EEWGztV3HkmdRaMtwEqu4_TsxPx0wM">0.1_Fonts</a>.</p>\n\n`;
   return body.replace(families,()=>merged).replace(roles,'');
 }
 // Set each large type sample in the font it names.
@@ -135,7 +135,8 @@ const articles=sections.map(s=>{
   if(s.id.startsWith('6-')) rendered=typeSamples(rendered);
   // Render original source tables inside accessible scroll regions, including without JS.
   rendered=rendered.replace(/<table>([\s\S]*?)<\/table>/g,(_,body)=>`<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(s.title)} table"><table>${body}</table></div>`);
-  return `<section class="guide-section" id="${s.id}"><h2>${esc(s.title)}</h2><div class="prose">${statusChiclets(rendered)}</div></section>`;
+  const membersNote=/^1[13]-/.test(s.id)?'<p class="members-note">Google links in this guide open for Red Hawk Robotics members only. Sign in with your team account.</p>':'';
+  return `<section class="guide-section" id="${s.id}"><h2>${esc(s.title)}</h2><div class="prose">${membersNote}${statusChiclets(rendered)}</div></section>`;
 }).join('');
 let html=await read('site/index.html');
 for(const [key,value] of Object.entries({NAV:nav,ARTICLES:articles})) html=html.replaceAll(`{{${key}}}`,value);
