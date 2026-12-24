@@ -16,6 +16,8 @@ for (const file of await readdir('dist',{recursive:true})) {
 const visibleHexValues=html.replace(/<[^>]*>/g,' ').match(/#[0-9a-fA-F]{6}\b/g)||[];
 assert(visibleHexValues.length>0,'Expected HEX values in the source guide');
 assert.equal((html.match(/class="hex-patch"/g)||[]).length,visibleHexValues.length,'Every visible HEX value needs a color patch');
+assert(!/class="chiclet[^>]*>[^<]*_/.test(html),'Chiclets use padding, not underscores');
+assert(!/<em>(?:NOT SET YET|NOT VERIFIED|TBD)<\/em>/.test(html),'Unset values need a status chiclet');
 assert(!html.includes('{{'), 'Unexpanded template token');
 assert(!html.includes('<!-- palette -->'), 'Unexpanded palette');
 const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);

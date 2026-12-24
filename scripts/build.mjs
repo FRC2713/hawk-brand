@@ -25,12 +25,22 @@ const nav = sections.map(s=>`<a href="#${s.id}">${esc(s.title)}</a>`).join('');
 const families=[['2713','2713 Numeral Mark'],['wing-double','Wing R Mark · double wing'],['wing-single','Wing R Mark · single wing'],['lockup','Wordmark, Horizontal'],['stacked','Wordmark, Vertical']];
 const gallery=families.map(([file,name])=>`<div class="asset-card"><div class="asset-preview ${file==='stacked'?'stacked':''}"><img src="assets/logos/${file}-red.svg" alt="${name}" loading="lazy"></div><div class="asset-info"><h3>${name}</h3><div class="downloads" aria-label="Download ${name}">${['red','black','white','grey','charcoal'].map(c=>`<a href="assets/logos/${file}-${c}.svg" download>${c} SVG</a>`).join('')}</div></div></div>`).join('');
 const textures=['a','b'].map(v=>`<figure><img src="assets/textures/variant-${v}-widescreen.png" alt="Variant ${v.toUpperCase()}" width="2000" height="1125" loading="lazy"><figcaption><strong>Variant ${v.toUpperCase()} — ${v==='a'?'Oversized marks':'Tessellated pattern'}</strong><span><a href="assets/textures/variant-${v}-widescreen.png" download>Widescreen PNG</a><a href="assets/textures/variant-${v}-portrait.png" download>Portrait PNG</a></span></figcaption></figure>`).join('');
+// Show unset values as status chiclets. The source pads its chiclets with underscores; the page uses real padding instead.
+const chiclet=(text,state='open')=>`<strong class="chiclet chiclet-${state}">${text}</strong>`;
+function statusChiclets(html) {
+  const unset='NOT SET YET|NOT VERIFIED|TBD';
+  return html
+    .replace(/<strong class="chiclet chiclet-(\w+)">_([^<]*)_<\/strong>/g,(_,state,text)=>chiclet(text,state))
+    .replace(new RegExp(`(?:<strong>)?<em>(${unset})</em>(?:</strong>)?`,'g'),(_,text)=>chiclet(text))
+    .replace(/(<(?:p|li)>)(?:<strong>)?(NOT SET YET)(?:<\/strong>)?(?= means)/g,(_,tag,text)=>tag+chiclet(text))
+    .replace(/(Example screenshot: )(not set yet)/g,(_,label,text)=>label+chiclet(text));
+}
 const articles=sections.map(s=>{
   let rendered=marked.parse(s.body);
   // Render original source tables inside accessible scroll regions, including without JS.
   rendered=rendered.replace(/<table>([\s\S]*?)<\/table>/g,(_,body)=>`<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(s.title)} table"><table>${body}</table></div>`);
   const extra=s.id.startsWith('5-')?`<div class="texture-grid">${textures}</div>`:s.id.startsWith('8-')?`<div class="asset-grid">${gallery}</div>`:'';
-  return `<section class="guide-section" id="${s.id}"><h2>${esc(s.title)}</h2><div class="prose">${rendered}</div>${extra}</section>`;
+  return `<section class="guide-section" id="${s.id}"><h2>${esc(s.title)}</h2><div class="prose">${statusChiclets(rendered)}</div>${extra}</section>`;
 }).join('');
 let html=await read('site/index.html');
 for(const [key,value] of Object.entries({NAV:nav,ARTICLES:articles})) html=html.replaceAll(`{{${key}}}`,value);
