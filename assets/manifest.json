@@ -24,6 +24,18 @@
     "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
   },
   {
+    "path": "assets/logos/2713-charcoal.svg",
+    "retrieved": "2026-12-24",
+    "sha256": "1ae37a7e14865f246d4cf7bd881513b3aa8cdd8b9426409e2e03f55ebe27930f",
+    "bytes": 1269,
+    "viewBox": "0 0 849.61 247.09",
+    "fills": [
+      "#333333"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-24; internal links omitted."
+  },
+  {
     "path": "assets/logos/2713-grey.svg",
     "retrieved": "2026-12-06",
     "sha256": "05f64e269f5c0ad45777098c779dd665e493ea086758b27aff10abb3cbc2b469",
@@ -70,6 +82,18 @@
     ],
     "note": "Original supplied artwork; preserve fills and geometry.",
     "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/lockup-charcoal.svg",
+    "retrieved": "2026-12-24",
+    "sha256": "a6a90ae5e1bb80a9d859bcae562a1f63e2e16461f29aa7f880702f4cae671a9f",
+    "bytes": 14828,
+    "viewBox": "0 0 1554.99 317.3",
+    "fills": [
+      "#333333"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-24; internal links omitted."
   },
   {
     "path": "assets/logos/lockup-grey.svg",
@@ -120,6 +144,18 @@
     "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
   },
   {
+    "path": "assets/logos/stacked-charcoal.svg",
+    "retrieved": "2026-12-24",
+    "sha256": "a9abb8910e99621380a2c8ff35d103e05c2e68e7c4eaf15ae5cc6917fe8c8f47",
+    "bytes": 16009,
+    "viewBox": "0 0 1554.99 583.99",
+    "fills": [
+      "#333333"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-24; internal links omitted."
+  },
+  {
     "path": "assets/logos/stacked-grey.svg",
     "retrieved": "2026-12-06",
     "sha256": "9d067ea6bdb53efea7e79991546f383cb398c0876cee5e15f9e29d28ca968ffa",
@@ -168,6 +204,18 @@
     "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
   },
   {
+    "path": "assets/logos/wing-double-charcoal.svg",
+    "retrieved": "2026-12-24",
+    "sha256": "3cbe02e6c31a4152c2e687f2c9f3a3eee7999abb7d895f9262ab56a2a740ee53",
+    "bytes": 1171,
+    "viewBox": "0 0 1338 274.05",
+    "fills": [
+      "#333333"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-24; internal links omitted."
+  },
+  {
     "path": "assets/logos/wing-double-grey.svg",
     "retrieved": "2026-12-06",
     "sha256": "866b46f0f428868f41e7ecd4a13da87da59f371f202d48be1df2959e37baba21",
@@ -214,6 +262,18 @@
     ],
     "note": "Original supplied artwork; preserve fills and geometry.",
     "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-06; internal links omitted."
+  },
+  {
+    "path": "assets/logos/wing-single-charcoal.svg",
+    "retrieved": "2026-12-24",
+    "sha256": "6a0c74c660ae6cc0e8d982bb1bddcdd81696b9afc17bbe195e74c3cb52bb4644",
+    "bytes": 735,
+    "viewBox": "0 0 1041.46 331.42",
+    "fills": [
+      "#333333"
+    ],
+    "note": "Original supplied artwork; preserve fills and geometry.",
+    "sourceCollection": "Team brand assets, original artwork retrieved 2026-12-24; internal links omitted."
   },
   {
     "path": "assets/logos/wing-single-grey.svg",
