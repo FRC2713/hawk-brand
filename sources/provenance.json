@@ -13,7 +13,7 @@
   "decisions": [
     {
       "topic": "Source wording",
-      "decision": "Preserve the document wording in BRAND.md and the rendered guide. Only HTML/Markdown structure, navigation, and linked asset downloads are added. Agent advice and source discrepancies are recorded separately. The Owners & Open Items section is no longer in the source and is kept as a marked repository section."
+      "decision": "Preserve the document wording in BRAND.md and the rendered guide. Only HTML/Markdown structure, navigation, and linked asset downloads are added. Agent advice and source discrepancies are recorded separately. The Owners & Open Items section is no longer in the source and was removed from BRAND.md at the user's request on 2026-12-24."
     },
     {
       "topic": "Typography update",
@@ -31,7 +31,13 @@
       "source": "Existing user QRScout repository, src/assets/fonts/SF Sports Night.ttf",
       "copyright": "v1.0 Created by ShyWedge, 1999. (http://welcome.to/ShyFonts)",
       "sha256": "f6ec52534c66bde7fc70329754fe093ed2afee7ab1a1ba6ea4ffb552fab2e3ef",
-      "license": "Not an OFL font. Retains original author terms; no additional redistribution license is granted by this repository."
+      "license": "Not an OFL font. ShyFoundry Freeware EULA, bundled as assets/fonts/sf-sports-night-LICENSE.pdf; no additional license is granted by this repository.",
+      "licenseFile": {
+        "path": "assets/fonts/sf-sports-night-LICENSE.pdf",
+        "source": "https://st.1001fonts.net/license/sf-sports-night/ShyFoundry%20Freeware%20EULA.pdf",
+        "retrieved": "2026-12-24",
+        "sha256": "95b92bb398934dc6c9071d672c2631a5d9004a5598e6b370a3e4cae4b01d08b0"
+      }
     }
   },
   "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Five charcoal SVG logos retrieved on 2026-12-24. Internal links and file IDs omitted by user request.",
@@ -47,5 +53,25 @@
     "title": "Red Hawk Robotics 2713 - Brand Quick Reference.docx",
     "retrieved": "2026-12-06",
     "status": "Superseded by a different file. Snapshot retired 2026-12-24; see git history."
-  }
+  },
+  "displayOnlyArtwork": {
+    "path": "site/images/cobrand-first-lockup.png",
+    "retrieved": "2026-12-24",
+    "sha256": "1a19e19b05e97532597656aa9bdad279230078fc87a29f0a84705b4fe67c1071",
+    "note": "Supplied PNG with only the divider recolored from #9A989A to Cool Grey 7 #A3A19E, at the user's request on 2026-12-24. Shown on the site for reference without a download link. Contains the FIRST logo."
+  },
+  "exampleImages": [
+    {
+      "path": "site/images/clear-space-diagram.png",
+      "retrieved": "2026-12-24",
+      "sha256": "90b37fbf7b5ade668a9c76f0e67679b1ee402fad00097784cac26133e804da39",
+      "note": "Diagram from the source document, unchanged."
+    },
+    {
+      "path": "site/images/footer-bar.png",
+      "retrieved": "2026-12-24",
+      "sha256": "bd1ad9d9a967466259342b87f566e6e26a19e502eaa765426e21686863831074",
+      "note": "Example picture from the source document, cropped to the area the document shows."
+    }
+  ]
 }

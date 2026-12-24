@@ -24,14 +24,33 @@ window.addEventListener('hashchange', () => {
     target.scrollIntoView();
   }
 });
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(entries => {
-    const visible = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-    if (!visible) return;
-    for (const link of navLinks) {
-      if (link.hash === '#' + visible.target.id) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    }
-  }, {rootMargin:'-90px 0px -65% 0px'});
-  sections.forEach(s => observer.observe(s));
+// Highlight the section at the reading line, just below where section links land.
+function highlightCurrentSection() {
+  const line = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 8;
+  // Near the end of the page, a linked section can be on screen without reaching the line.
+  const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  const linked = atEnd && sections.find(section => {
+    const {top} = section.getBoundingClientRect();
+    return '#' + section.id === location.hash && top > line && top < window.innerHeight;
+  });
+  const current = linked || sections.find(section => {
+    const {top, bottom} = section.getBoundingClientRect();
+    return top <= line && bottom > line;
+  });
+  for (const link of navLinks) {
+    if (current && link.hash === '#' + current.id) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
 }
+let highlightQueued = false;
+function queueHighlight() {
+  if (highlightQueued) return;
+  highlightQueued = true;
+  requestAnimationFrame(() => { highlightQueued = false; highlightCurrentSection(); });
+}
+window.addEventListener('scroll', queueHighlight, {passive: true});
+window.addEventListener('resize', queueHighlight);
+window.addEventListener('load', queueHighlight);
+window.addEventListener('hashchange', queueHighlight);
+search.addEventListener('input', queueHighlight);
+queueHighlight();
