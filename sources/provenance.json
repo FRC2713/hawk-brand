@@ -21,7 +21,7 @@
     },
     {
       "topic": "Clear Sky token",
-      "decision": "Renamed light-teal to clear-sky without a deprecated alias, as the user chose on 2026-12-24, pending reviewer confirmation."
+      "decision": "Renamed light-teal to clear-sky without a deprecated alias, as the user and reviewer agreed on 2026-12-24, because no app uses these tokens yet."
     }
   ],
   "fonts": {

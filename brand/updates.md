@@ -6,7 +6,7 @@ These updates are separate from the original document text in BRAND.md.
 
 The guide now follows "Red Hawk Robotics 2713 - Brand Reference" (in progress, December 2026). It is a different file from the September 2026 "Brand Quick Reference" this repository used before, not a new revision of it. The September snapshot is retired and remains in git history.
 
-- **Breaking token change:** the color key `light-teal` is now `clear-sky`, so `--hawk-light-teal` is now `--hawk-clear-sky` (#5FC7BA to #35B7EA). There is no alias. Apps that use the old name must be edited when they update.
+- **Breaking token change:** the color key `light-teal` is now `clear-sky`, so `--hawk-light-teal` is now `--hawk-clear-sky` (#5FC7BA to #35B7EA). There is no alias, because no app uses these tokens yet.
 - **Display text:** Barlow Condensed now starts at 36 pt (was 20 pt), for slides and print only, never in Docs.
 - **SF Sports Night:** the source now limits it to hand-designed Canva pieces: "Never web, apps or Google files. Default: Barlow." The user confirmed this on December 24, 2026. This narrows the December 7 entry below, which allowed it for any collateral built outside Google Workspace.
 - Charcoal SVGs are added for all five artwork files, as listed in the source's §8.
