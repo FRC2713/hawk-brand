@@ -1,6 +1,6 @@
 # Working in hawk-brand
 
-Before changing brand content, read BRAND.md and sources/brand-quick-reference.md. Preserve the source wording in BRAND.md. Record user-requested changes in brand/updates.md, with dates. Keep compilation decisions and app implementation advice separate. Preserve unresolved values and owner placeholders.
+Before changing brand content, read BRAND.md and sources/brand-reference.md. Preserve the source wording in BRAND.md. Record user-requested changes in brand/updates.md, with dates. Keep compilation decisions and app implementation advice separate. Preserve unresolved values and owner placeholders.
 
 For Hawk app UI work, start with agents/hawk-apps.md. For exact colors, use brand/tokens.json. For artwork, use originals indexed in assets/manifest.json. Treat supplied logo geometry and fills as immutable.
 

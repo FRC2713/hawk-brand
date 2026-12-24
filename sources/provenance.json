@@ -1,19 +1,27 @@
 {
   "source": {
-    "title": "Red Hawk Robotics 2713 - Brand Quick Reference.docx",
-    "edition": "September 2026 working reference",
-    "modified": "2026-12-04T16:19:16.370Z",
-    "revision": "AIABs58RaglztplKGUPEa0tEch1ehRyd_bp88gSgH-tTZxgMd7Ol4lJ9d1z2lVFvw-ks8_-G1AkF7Vt9R_FyJQp7quRdyM4oWGI",
-    "retrieved": "2026-12-06"
+    "title": "Red Hawk Robotics 2713 - Brand Reference",
+    "edition": "In progress, December 2026",
+    "format": "Google Doc",
+    "modified": "2026-12-24T15:53:28.544Z",
+    "revision": "1",
+    "revisionModified": "2026-12-19T12:46:12.986Z",
+    "revisionNote": "Drive listed only revision 1 for this Google Doc, although the file was modified later. Use the modified time to identify the content retrieved.",
+    "retrieved": "2026-12-24",
+    "snapshot": "sources/brand-reference.md"
   },
   "decisions": [
     {
       "topic": "Source wording",
-      "decision": "Preserve the document wording in BRAND.md and the rendered guide. Only HTML/Markdown structure, navigation, and linked asset downloads are added. Agent advice and source discrepancies are recorded separately."
+      "decision": "Preserve the document wording in BRAND.md and the rendered guide. Only HTML/Markdown structure, navigation, and linked asset downloads are added. Agent advice and source discrepancies are recorded separately. The Owners & Open Items section is no longer in the source and is kept as a marked repository section."
     },
     {
       "topic": "Typography update",
-      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06, then reversed that override on 2026-12-07 to use Barlow for headings and titles (and Barlow Condensed for display) for better readability and Google Docs compatibility. Both decisions are recorded in brand/updates.md. The source document typography wording is preserved."
+      "decision": "User requested SF Sports Night for major headings and titles on 2026-12-06, then reversed that override on 2026-12-07 to use Barlow for headings and titles (and Barlow Condensed for display) for better readability and Google Docs compatibility. The December 2026 source, retrieved 2026-12-24, further limits SF Sports Night to hand-designed Canva pieces, which the user confirmed. All decisions are recorded in brand/updates.md."
+    },
+    {
+      "topic": "Clear Sky token",
+      "decision": "Renamed light-teal to clear-sky without a deprecated alias, as the user and reviewer agreed on 2026-12-24, because no app uses these tokens yet."
     }
   ],
   "fonts": {
@@ -26,7 +34,7 @@
       "license": "Not an OFL font. Retains original author terms; no additional redistribution license is granted by this repository."
     }
   },
-  "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Internal links and file IDs omitted by user request.",
+  "assetRetrieval": "Original SVG logos and PNG textures retrieved from team brand asset folders on 2026-12-06. Five charcoal SVG logos retrieved on 2026-12-24. Internal links and file IDs omitted by user request.",
   "officialReferenceCheck": {
     "url": "https://www.firstinspires.org/brand/logos-guidelines",
     "checked": "2026-12-06",
@@ -34,5 +42,10 @@
   },
   "publication": {
     "internalLinks": "Removed from public source, snapshots, manifest, site, and local root commit before publication, as requested 2026-12-06."
+  },
+  "previousSource": {
+    "title": "Red Hawk Robotics 2713 - Brand Quick Reference.docx",
+    "retrieved": "2026-12-06",
+    "status": "Superseded by a different file. Snapshot retired 2026-12-24; see git history."
   }
 }

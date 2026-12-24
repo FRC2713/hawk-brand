@@ -1,8 +1,8 @@
-# Brand Quick Reference
+# Brand Reference
 
 Red Hawk Robotics · Team 2713 · Melrose, MA.
 
-September 2026
+In progress · December 2026
 
 ## 1 · About This Guide
 
@@ -12,18 +12,18 @@ This guide documents that team-specific system — the one to use for engineerin
 
 ## 2 · Color Palette
 
-Eight defined colors. Four of the eight — True Red, White, Black, and Cool Grey 7 — are the Melrose Public Schools palette verbatim, now carrying the district's own production values. Charcoal, Light Grey, and Light Teal are team additions; Tone Red exists only inside the texture.
+Eight defined colors. Four of the eight — True Red, White, Black, and Cool Grey 7 — are the Melrose Public Schools palette verbatim, now carrying the district's own production values. Charcoal, Light Grey, and Clear Sky are team additions; Tone Red exists only inside the texture.
 
-| COLOR | HEX | USE FOR |
-| --- | --- | --- |
-| True Red (primary) | #BA0C2F | Dominant color. Backgrounds, logos, headers, primary buttons and CTAs. |
-| Tone Red (texture) | #C91F43 | The tone-on-tone background pattern only. Never text. |
-| Charcoal (secondary) | #333333 | UI text, high-contrast backgrounds, alternate logo color. |
-| Black (district) | #000000 | The school district's secondary color. |
-| Cool Grey 7 (district) | #A3A19E | The school district’s grey. |
-| Light Grey (surface) | #F2F2F2 | Callout and table-row surfaces, page panels. The "light grey background" the logo rules refer to. |
-| White | #FFFFFF | Backgrounds; reversed logo and text on red or charcoal. |
-| Light Teal (tertiary) | #5FC7BA | Accent only: icons, tags, dividers, chart highlights. Limited uses as text. |
+| COLOR | HEX | USE FOR | SAFE AS TEXT ON |
+| --- | --- | --- | --- |
+| True Red (primary) | #BA0C2F | Dominant color. Backgrounds, logos, headers, primary buttons and CTAs. | White, Light Grey |
+| Tone Red (texture) | #C91F43 | The tone-on-tone background pattern only. Never text. | Never use as text |
+| Charcoal (secondary) | #333333 | UI text, high-contrast backgrounds, alternate logo color. | White, Light Grey, Clear Sky |
+| Black (district) | #000000 | The school district's secondary color. | White, Light Grey |
+| Cool Grey 7 (district) | #A3A19E | The school district’s grey. | Charcoal or Black, normal text only |
+| Light Grey (surface) | #F2F2F2 | Callout and table-row surfaces, page panels. The "light grey background" the logo rules refer to. | Use as a background only |
+| White | #FFFFFF | Backgrounds; reversed logo and text on red or charcoal. | True Red, Charcoal, Black |
+| Clear Sky (tertiary) | #35B7EA | Accent only: icons, tags, dividers, chart highlights. Limited uses as text. | Charcoal or Black only, never White |
 
 Do not introduce colors outside this palette for standing team materials (shirts, banners, sponsor decks, pit displays). Occasional expanded palettes may be used for special one-off initiatives with pre-approval from team leadership.
 
@@ -33,14 +33,14 @@ The HEX codes listed above are not enough for production goods alone. For shirts
 
 | COLOR | RGB | CMYK (COATED) | PANTONE | THREAD |
 | --- | --- | --- | --- | --- |
-| True Red | 186 · 12 · 47 | 3 · 100 · 70 · 12 | 200 C | _NEEDS INPUT_ |
-| Tone Red | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
-| Charcoal | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
-| Black | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
-| Cool Grey 7 | 163 · 161 · 158 | 3 · 1 · 0 · 39 | Cool Grey 7 | _NEEDS INPUT_ |
-| Light Grey | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
-| White | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ | _NEEDS INPUT_ |
-| Light Teal | 95 · 199 · 186 | 52 · 0 · 27 · 22 | 3252 C _VERIFY_ | _NEEDS INPUT_ |
+| True Red | 186 · 12 · 47 | 3 · 100 · 70 · 12 | 200 C | _NOT SET YET_ |
+| Tone Red | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ |
+| Charcoal | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ |
+| Black | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ |
+| Cool Grey 7 | 163 · 161 · 158 | 3 · 1 · 0 · 39 | Cool Grey 7 | _NOT SET YET_ |
+| Light Grey | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ |
+| White | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ | _NOT SET YET_ |
+| Clear Sky | 53 · 183 · 234 | 77 · 22 · 0 · 8 | 298 C _NOT VERIFIED_ | _NOT SET YET_ |
 
 True Red is Pantone 200 C. It is best practice to provide a vendor with all available codes for the color to be produced. Where possible and applicable, provide the Pantone, HEX, and CMYK codes to all producers.
 
@@ -48,15 +48,17 @@ Embroidery: record the thread brand and number the first vendor actually stitche
 
 Screen-print on a dark garment: red on black loses saturation. Ask for a white underbase.
 
+NOT SET YET means we have no approved value. Ask the Brand Owner before you order, and don't guess or convert a value from the HEX code.
+
 ## 4 · Accessibility & Contrast
 
 Text color choices are checked against WCAG 2.1 ([webaim.org/resources/contrastchecker](http://webaim.org/resources/contrastchecker)). Three rules to always follow:
 
-White text only on True Red, Charcoal, or Ink Black backgrounds. Charcoal text on True Red fails badly (1.9:1) — never put charcoal or dark text on a red background or on the red texture.
+White text only on True Red, Charcoal, or Black backgrounds. Charcoal text on True Red fails badly (1.9:1) — never put charcoal or dark text on a red background or on the red texture.
 
-Light Teal is an accent color only. It fails as text and as a text background against white. Use it for icons, dividers, tags, and chart highlights.
+Clear Sky is an accent color only. It fails as text and as a text background against white. Use it for icons, dividers, tags, and chart highlights.
 
-Never encode information by color alone. In charts, pair every color with a label, a pattern, or a direct annotation — a teal-vs-red chart is unreadable to a red-green colorblind viewer and to anyone reading a grayscale printout of our portfolio.
+Never encode information by color alone. In charts, pair every color with a label, a pattern, or a direct annotation — a blue-vs-red chart is unreadable to a red-green colorblind viewer and to anyone reading a grayscale printout of our portfolio.
 
 | SAMPLE | COMBINATION | RATIO | RESULT |
 | --- | --- | --- | --- |
@@ -66,11 +68,11 @@ Never encode information by color alone. In charts, pair every color with a labe
 | Aa 24 | Charcoal text / White bg | 12.6 : 1 | Pass — AA all sizes |
 | Aa 24 | White text / True Red bg | 6.6 : 1 | Pass — AA all sizes |
 | Aa 24 | True Red text / White bg | 6.6 : 1 | Pass — AA all sizes |
-| Aa 24 | Teal text / Charcoal bg | 6.2 : 1 | Pass — AA all sizes |
+| Aa 24 | Clear Sky text / Charcoal bg | 5.5 : 1 | Pass — AA all sizes |
 | Aa 24 | Cool Grey 7 text / Charcoal bg | 4.9 : 1 | Pass — AA normal text only |
 | Aa 24 | Charcoal text / True Red bg | 1.9 : 1 | Fail — never |
 | Aa 24 | Cool Grey 7 text / White bg | 2.6 : 1 | Fail — never as text |
-| Aa 24 | Teal text or bg / White | 2.0 : 1 | Fail — accent only |
+| Aa 24 | Clear Sky text or bg / White | 2.3 : 1 | Fail — accent only |
 
 ## 5 · Signature Background Texture
 
@@ -94,36 +96,36 @@ Always built from our own marks (wing or 2713) — never a generic pattern or st
 
 Tint stays subtle: one Tone Red on True Red, at full opacity, never a third color.
 
-Ready-made backgrounds live in 0.2_Textures: both variants, widescreen and portrait.
+Ready-made backgrounds live in 0.2_Textures : both variants, widescreen and portrait.
 
 Variant A's marks sit flush to opposite corners — touching the edges, never cropped by them — and the middle is empty. That empty diagonal is where the title goes — don't fill it with a second element.
 
 ## 6 · Typography
 
-Barlow for headings — a clean grotesque sans with a slightly rounded warmth, uncondensed, so it stays legible at heading sizes. Barlow Condensed is the display cut, for large statements. Open Sans for body — a neutral workhorse that pairs cleanly with Barlow without competing. Roboto Mono for figures only. All four are free Google Fonts, available in Docs and Slides with nothing to install, and already wired into our templates.
+Barlow for headings — a clean grotesque sans with a slightly rounded warmth, uncondensed, so it stays legible at heading sizes. Barlow Condensed is the display cut, only for very large text on slides and in print, at 36 pt and up. Document titles use Barlow Bold. Open Sans for body — a neutral workhorse that pairs cleanly with Barlow without competing. Roboto Mono for figures only. All four are free Google Fonts, available in Docs and Slides with nothing to install, and already wired into our templates.
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Why we don't use the district's typefaces -</strong> The district system specifies a custom athletic display face (which exists only as logo artwork and cannot be typeset) and <strong>Univers</strong> as its secondary text face. Univers is a licensed commercial typeface and is not available in Google Docs or Slides. Barlow and Open Sans are our documented substitutes: Barlow's slightly squared grotesque forms echo the district's letterforms, and both are free and pre-installed.</p></div></div></div>
 
 | FAMILY | CUTS WE USE | ROLE | SOURCE |
 | --- | --- | --- | --- |
 | Barlow | Bold Italic, Semi Bold, Normal | All headings, subtitles, table headers | Google Fonts — add via More fonts |
-| Barlow Condensed | Bold Italic | Display, 20pt and up | Google Fonts — add via More fonts |
+| Barlow Condensed | Bold Italic | Display on slides and print only, 36 pt and up | Google Fonts — add via More fonts |
 | Open Sans | Normal, Semi Bold | Body copy, captions, table cells | Built into Docs and Slides |
 | Roboto Mono | Normal, Bold | Numbers only: scores, times, dimensions — tabular figures | Built into Docs and Slides |
-| SF Sports Night |  | Can be used for portfolios and design forward collateral built outside of Google Drive | Not available for Google Products, Install from 0.1_Fonts |
+| SF Sports Night |  | Design-forward Hand-designed Canva pieces only (posters, portfolios). Never web, apps or Google files. Default: Barlow. | Not available for Google Products, Install from 0.1_Fonts |
 | Univers<br>(district font) | — | Not used — licensed, unavailable in Google Workspace | Substituted by Barlow / Open Sans |
 
-<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong><em>BUILT TO COMPETE</em></strong></p><p><strong>Barlow Condensed Bold Italic, caps,</strong> <strong>20</strong><strong>pt+.</strong> Cover titles, divider slides, banners, shirt backs. Below 20pt it stops reading as display and starts competing with Heading 1, which stays uncondensed.</p></div><div class="source-layout-cell"><p><strong>6.1</strong><strong>s</strong> <strong>· 115 · 98.6</strong><strong>%</strong></p><p><strong>Roboto Mono for figures only</strong> — scores, cycle times, tolerances, dimensions, dates. Never prose. Pad to equal digit count (070, not 70) and right-align numeric columns so data stacks like a timing tower.</p></div></div></div>
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong><em>BUILT TO COMPETE</em></strong></p><p><strong>Barlow Condensed Bold Italic, caps, 36 pt+.</strong> Divider slides, big numbers, banners, shirt backs. Never in Docs. Below 36 pt it stops reading as display and starts competing with Heading 1, which stays uncondensed.</p></div><div class="source-layout-cell"><p><strong>6.1</strong><strong>s</strong> <strong>· 115 · 98.6</strong><strong>%</strong></p><p><strong>Roboto Mono for figures only</strong> — scores, cycle times, tolerances, dimensions, dates. Never prose. Pad to equal digit count (070, not 70) and right-align numeric columns so data stacks like a timing tower.</p></div></div></div>
 
 | ROLE | FONT | USE FOR |
 | --- | --- | --- |
-| Title | Barlow Bold, 28pt | Cover-page team name |
+| Title | Barlow Bold, 28pt | Document titles and the cover-page team name |
 | Subtitle | Barlow Regular, 14pt | Cover-page tagline |
 | Heading 1 | Barlow Bold Italic, ALL CAPS, 15pt | Major section titles |
 | Heading 2 / 3 / 4 | Barlow SemiBold, title case, 13 / 12 / 11pt | Subsections and minor headings |
 | Body | Open Sans Regular / SemiBold, 10.5pt min | Paragraphs, tables, captions |
 | Caption / label | Open Sans SemiBold, 10.5pt | Figure captions, table labels, footers |
-| Display | Barlow Condensed Bold Italic, CAPS, 36pt+ | Cover titles, divider slides, banners, shirt backs |
+| Display | Barlow Condensed Bold Italic, CAPS, 36pt+ | Divider slides, big numbers, banners, shirt backs. Never in Docs |
 | Figures | Roboto Mono Regular / Bold, tabular | Scores, times, measurements, dates — never prose |
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Document Readability Floor: 10.5pt</strong> No text on any team material is set below 10.5pt.</p><p><strong>Slides Readability Floor: 12 pt</strong> at 1920×1080.</p></div></div></div>
@@ -132,15 +134,15 @@ Barlow for headings — a clean grotesque sans with a slightly rounded warmth, u
 
 Each pattern is shown with a real example. Drop a screenshot from the current portfolio or Slides template into each frame so the written rule and the actual artifact stay in sync.
 
-<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Callout rails</h4><p>Light Grey #F2F2F2 panel, 4px rail on the left, 12/14px padding, Barlow SemiBold lead line. The rail color carries the meaning and is the only thing that varies: <strong>True Red for a rule or a correction</strong> — something you must comply with or stop doing — and <strong>Light Teal for context</strong> — rationale, background, or what changed. 44</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Nothing below 10.5pt</strong> A rule. Red rail.</p></div></div></div><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Why Barlow, not Univers</strong> Context. Teal rail.</p></div></div></div></div></div></div>
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Callout rails</h4><p>Light Grey #F2F2F2 panel, 4px rail on the left, 12/14px padding, Barlow SemiBold lead line. The rail color carries the meaning and is the only thing that varies: <strong>True Red for a rule or a correction</strong> — something you must comply with or stop doing — and <strong>Clear Sky for context</strong> — rationale, background, or what changed. 44</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row callout-rail callout-rule"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Nothing below 10.5pt</strong> A rule. Red rail.</p></div></div></div><div class="source-layout"><div class="source-layout-row callout-rail callout-context"><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Why Barlow, not Univers</strong> Context. Clear Sky rail.</p></div></div></div></div></div></div>
 
-<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Section header band</h4><p>A full-width red (textured) band across the top of a page or slide, heading set below it in red or white Barlow.</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p>Example: section header band — insert screenshot</p></div></div></div></div></div></div>
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Section header band</h4><p>A full-width red (textured) band across the top of a page or slide, heading set below it in red or white Barlow.</p></div><div class="source-layout-cell"><div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p>Example screenshot: not set yet</p></div></div></div></div></div></div>
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Footer bar</h4><p>Plain white, black text throughout: 2713 mark (black) left, document title centered, page number at lower right.</p></div><div class="source-layout-cell"></div></div></div>
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Callout bubble</h4><p>A rounded red shape for a fun fact, stat, or side note — bold white Barlow label, white Open Sans body underneath. Typically no more than one per page or slide.</p></div><div class="source-layout-cell"></div></div></div>
 
-<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Status chiclet</h4><p>A short status tag set inline in running text or a table cell: Light Teal #5FC7BA ground, Charcoal #1C1C1C text, Barlow Bold, caps, 3/8px padding, square corners.</p><p>The teal chiclet marks an open item; a Cool Grey 7 chiclet with Charcoal text marks a closed or archived one.</p></div><div class="source-layout-cell"><p><strong>_</strong><strong>NEEDS INPUT</strong><strong>_</strong>     <strong></strong></p><p><strong>_</strong><strong>CLOSED</strong><strong>_</strong> <strong></strong></p></div></div></div>
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Status chiclet</h4><p>A short status tag set inline in running text or a table cell: Clear Sky #35B7EA ground, Charcoal #333333 text, Barlow Bold, caps, 3/8px padding, square corners.</p><p>The Clear Sky chiclet marks an open item; a Cool Grey 7 chiclet with Charcoal text marks a closed or archived one.</p></div><div class="source-layout-cell"><p><strong class="chiclet chiclet-open">_NOT SET YET_</strong></p><p><strong class="chiclet chiclet-closed">_CLOSED_</strong></p></div></div></div>
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><h4>Angled Cut Section Header</h4><p>The angled edge is <strong>10° from the nearest axis, leaning right</strong> — the exact italic slant of our own 2713 mark. Do not mirror. Use it on cover cuts, divider bands, and the top edge of footer blocks.</p></div><div class="source-layout-cell"></div></div></div>
 
@@ -148,7 +150,7 @@ Each pattern is shown with a real example. Drop a screenshot from the current po
 
 ## 8 · Logo Usage
 
-We have four team marks, each supplied in red, black, white, and grey.
+We have four team marks, each supplied in red, black, white, grey, and charcoal.
 
 <div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"></div><div class="source-layout-cell"></div><div class="source-layout-cell"></div></div><div class="source-layout-row"><div class="source-layout-cell"><p><strong>2713 Numeral Mark</strong></p><p>The primary logo for documents which will be used within <em>FIRST</em> facing applications. Our team number is the most recognizable piece of our branding in these situations.</p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p><strong>Wing R Mark</strong></p><p>Two versions: <strong>double wing</strong> (shown) and <strong>single wing</strong> (left wing only). Double for centered placement, single when against an edge.</p></div></div></div>
 
@@ -156,16 +158,18 @@ We have four team marks, each supplied in red, black, white, and grey.
 <strong></strong></p></div><div class="source-layout-cell"></div><div class="source-layout-cell"><p>The full wordmark over the 2713 numerals. For <strong>square and vertical</strong> spaces the horizontal lockup can't fill — shirt backs, roll-up banners, pit signage, profile images. The numerals are set to the width of &quot;ROBOTICS&quot;.
 <strong></strong></p></div></div></div>
 
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong>Wing R + 2713 Mark (not designed yet)</strong></p><p>Space saved for a planned mark, likely built from the single wing R and 2713. No file yet, so don’t make your own version.</p></div></div></div>
+
 Pairing rules:
 
 | BACKGROUND | USE THIS LOGO FILE |
 | --- | --- |
-| White or Light Grey #F2F2F2 | Red (preferred) or Black |
+| White or Light Grey #F2F2F2 | Red (preferred), Black or Charcoal |
 | True Red, including textured red | White |
 | Charcoal or Black | White |
 | Busy photo | White or Black on a solid shape behind it — never straight on the photo |
 
-Don't recolor the logos outside the four supplied variants (red / black / white / charcoal).
+Don't recolor the logos outside the supplied colors (red / black / white / grey / charcoal).
 
 Don't stretch, skew, rotate, or add effects — no drop shadows, glows, or outlines.
 
@@ -174,6 +178,19 @@ Don't place a colored logo on a low-contrast background, including on the textur
 Don't recreate either mark by typesetting. Always use the supplied vector or image file.
 
 Don't tilt or rotate a mark.
+
+### Logo files
+
+Use the files at the top of 0.0_Logos. Each name below comes as a PNG and an SVG. Replace [color] with red, black, white, grey or charcoal, for example wing-double-white.svg. Files in the z_OLD folder are retired, so don't use them.
+
+| MARK | FILE NAME | COLORS |
+| --- | --- | --- |
+| 2713 Numeral Mark | 2713-[color] | Red, black, white, grey, charcoal |
+| Wing R Mark, double wing | wing-double-[color] | Red, black, white, grey, charcoal |
+| Wing R Mark, single wing | wing-single-[color] | Red, black, white, grey, charcoal |
+| Wordmark, Horizontal | lockup-[color] | Red, black, white, grey, charcoal |
+| Wordmark, Vertical | stacked-[color] | Red, black, white, grey, charcoal |
+| Our lockup with the FIRST logo | cobrand-first-lockup | Full color only |
 
 ## 9 · Clear Space & Minimum Size
 
@@ -246,7 +263,7 @@ This is the one arrangement in this section that is ours to define, because thei
 
 Order — our full stacked lockup on the left, hairline rule, FIRST mark on the right. Use the full lockup rather than the bare 2713 mark whenever the space allows it.
 
-Divider — a 1 px (0.5 pt in print) vertical hairline in Cool Gray 7 (#9A989A), set to the height of the taller mark’s artwork plus a little.
+Divider — a 1 px (0.5 pt in print) vertical hairline in Cool Grey 7 (#A3A19E), set to the height of the taller mark’s artwork plus a little.
 
 Gap — the space on each side of the rule is the larger of our X (½ H) and their F-width. On their side, their number always governs, so measure the F and use it if it is bigger.
 
@@ -284,31 +301,45 @@ Never rebuild their mark by tracing, screenshotting, or pulling it off a web pag
 
 Official artwork and the current guidelines: [firstinspires.org/brand/logos-guidelines](https://www.firstinspires.org/brand/logos-guidelines). Additional formats and lockups by request to marketing@firstinspires.org — allow five business days.
 
-FIRST Logo files   0.8_Sponsor Logos > ​​FIRST Logos
+FIRST Logo files   0.8_Sponsor Logos > FIRST Logos
 
 ## 11 · Templates
 
-Start from a template every time. It’s the fastest and easiest way to stay on brand — the fonts, colors, textures, and layout patterns are already built in. Make a copy; never edit the template itself.
+Start every new team file from a template. It’s the fastest and easiest way to stay on brand: the fonts, colors, textures and layouts are already built in. Every template below is in our Red Hawk Robotics template gallery.
 
-| TEMPLATE | USE FOR | LINK |
-| --- | --- | --- |
-| Team Slides template | Sponsor decks, presentations, outreach | _NEEDS INPUT: PASTE URL_ |
-| Team Doc template | Portfolios, reports, letters | _NEEDS INPUT: PASTE URL_ |
-| TBD |  |  |
-| TBD |  |  |
-| Social graphic template | Instagram posts and stories | _NEEDS INPUT: PASTE URL_ |
-| Sponsor thank-you letter | Fundraising correspondence | NEEDS INPUT: PASTE URL_ |
+### Start a new file from a template
+
+1. In the Red Hawk shared drive, open the folder where the new file belongs.
+2. Click New, point to Google Docs, Sheets, Slides or Forms, and choose From a template.
+3. In the gallery, open the Red Hawk Robotics section and pick a template. This makes a new file that’s yours to edit.
+4. Rename the file. If it opened in My Drive, move it to the right folder in the Red Hawk shared drive.
+
+<div class="source-layout"><div class="source-layout-row"><div class="source-layout-cell"><p><strong>Never edit or copy the originals.</strong> The files in 0.3_Templates are the live gallery templates, so a change there changes everyone’s starting point. Leave a comment on the original to suggest a change.</p></div></div></div>
+
+| TEMPLATE | USE FOR |
+| --- | --- |
+| RHR Team Slides Template | Sponsor decks, presentations, outreach and meeting slides. 16 ready layouts. |
+| Red Hawk Rumble Slides Template | Event-day slides for the Red Hawk Rumble FLL event. Check the award list each season. |
+| TEMPLATE: Blank Doc | Any team document that doesn’t fit another template, like plans, notes and reports. |
+| TEMPLATE: White Paper | Technical write-ups: design decisions, test results and mechanism deep dives. |
+| TEMPLATE: SOP | Step-by-step procedures. Save a named version for each release. |
+| TEMPLATE: Thank You Note | Thank-you letters to sponsors, donors and volunteers. |
+| TEMPLATE: Donation Receipt | Tax receipts for donations, sent by the treasurer. |
+| TEMPLATE: List Sheet | Grant trackers, inventories, budgets and other lists. To-do lists go in Slack Lists, and personal info stays out of sheets. |
+| TEMPLATE: Reimbursement | Expense reimbursement requests, following SOP: Get Reimbursed for an Expense. |
+| TEMPLATE: Sign-up Form | Event and activity sign-ups for students and mentors. |
+| TEMPLATE: Blank Form | Any other team form. |
 
 ## 12 · Working in Google Workspace
 
-Team members should be able to design and write functional documents without access to Canva or Adobe Suite, but some of our branding suite requires adjusting settings in your Drive file to use the fonts, colors, and textures. Follow these steps towards the solution - no shortcuts!
+Team members should be able to design and write functional documents without access to Canva or Adobe Suite, but some of our branding suite requires adjusting settings in your Drive file to use the fonts, colors, and textures.
 
 For portfolios, flyers, and other heavily designed documentation, team members should use their Canva account and share their designs with the Red Hawk Robotics Canva Team.
 
 | ELEMENT | IN SLIDES | IN DOCS |
 | --- | --- | --- |
 | Fonts | Barlow and Open Sans are added via More fonts once per account, then set in the template. Both are already the template defaults. |  |
-| Palette | Set the seven colors as Theme colors in Slide → Edit theme. They then appear in every color picker in the file. | Docs has no theme colors. Add each hex once under Custom — it sticks in your recents. Work from a copy of the template so they're already there. |
+| Palette | Set all eight colors as Theme colors in Slide → Edit theme. They then appear in every color picker in the file. | Docs has no theme colors. Add each hex once under Custom — it sticks in your recents. Work from a copy of the template so they're already there. |
 | Texture panels | Use the widescreen PNG as the layout background in Edit theme, so it applies to every slide of that layout. | Docs page color is solid only. Insert the portrait PNG as an image, set wrap to Behind text. |
 | Footer bar | In the theme master, with slide numbers via Insert → Slide numbers. | Docs' native footer, page number via Insert → Page numbers. Never typed by hand. |
 | Callout bubble | A rounded rectangle shape, red fill, no outline. | Docs has no rounded shapes in the body — use Insert → Drawing. |
@@ -336,13 +367,22 @@ District's original brand guide PDF, for anything not covered here — 0.9_Refer
 
 ## 14 · Owners & Open Items
 
+_Repository section. The December 2026 source document no longer includes this section. It is kept here so open items stay tracked; the wording of the first table comes from the September 2026 source._
+
 Every unresolved item has one owner and one date. Review this table at the start of each build season.
 
-| ITEM | OWNER | DUE |
-| --- | --- | --- |
-| Record the thread brand and number from the first apparel order, and add it to §3 | Apparel lead | First order of the season |
-| Add 10° panel band images to /Textures so Docs users can insert the angled cut | Media & Outreach lead | Before kickoff 2027 |
-| Delete the old fill-less SVGs from /Logos so nobody grabs one by mistake | Brand Owner | This week |
-| Fill the layout-pattern example frames in §7 with real screenshots from the portfolio | Media & Outreach lead | This week |
-| Paste the four template URLs into §10 | Brand Owner | This week |
-| Name the Brand Owner in §1 and in this table | Lead mentor | This week |
+| ITEM | OWNER | DUE | STATUS |
+| --- | --- | --- | --- |
+| Record the thread brand and number from the first apparel order, and add it to §3 | Apparel lead | First order of the season | Open |
+| Add 10° panel band images to /Textures so Docs users can insert the angled cut | Media & Outreach lead | Before kickoff 2027 | Open |
+| Delete the old fill-less SVGs from /Logos so nobody grabs one by mistake | Brand Owner | This week | Open |
+| Fill the layout-pattern example frames in §7 with real screenshots from the portfolio | Media & Outreach lead | This week | Open |
+| Paste the four template URLs into §10 | Brand Owner | This week | Done. The URLs exist in the December 2026 source §11 and stay unpublished here. |
+| Name the Brand Owner in §1 and in this table | Lead mentor | This week | Open |
+
+Items added by the repository, December 24, 2026:
+
+| ITEM | OWNER | DUE | STATUS |
+| --- | --- | --- | --- |
+| Confirm where the Clear Sky CMYK (77 · 22 · 0 · 8) came from. It equals a plain conversion of the HEX code, and §3 says not to convert a value from the HEX code. | _NOT SET YET_ | _NOT SET YET_ | Open |
+| Verify the Clear Sky Pantone candidate, 298 C, which the source marks NOT VERIFIED | _NOT SET YET_ | _NOT SET YET_ | Open |

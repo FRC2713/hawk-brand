@@ -2,6 +2,15 @@
 
 These updates are separate from the original document text in BRAND.md.
 
+## December 24, 2026: New source document
+
+The guide now follows "Red Hawk Robotics 2713 - Brand Reference" (in progress, December 2026). It is a different file from the September 2026 "Brand Quick Reference" this repository used before, not a new revision of it. The September snapshot is retired and remains in git history.
+
+- **Breaking token change:** the color key `light-teal` is now `clear-sky`, so `--hawk-light-teal` is now `--hawk-clear-sky` (#5FC7BA to #35B7EA). There is no alias, because no app uses these tokens yet.
+- **Display text:** Barlow Condensed now starts at 36 pt (was 20 pt), for slides and print only, never in Docs.
+- **SF Sports Night:** the source now limits it to hand-designed Canva pieces: "Never web, apps or Google files. Default: Barlow." The user confirmed this on December 24, 2026. This narrows the December 7 entry below, which allowed it for any collateral built outside Google Workspace.
+- Charcoal SVGs are added for all five artwork files, as listed in the source's §8.
+
 ## December 7, 2026: Switch headings back to Barlow
 
 The user requested switching headings and titles off SF Sports Night and back to Barlow, citing lower readability for default headings and the fact that SF Sports Night is not available in Google Docs.
@@ -12,19 +21,19 @@ This supersedes the December 6, 2026 SF Sports Night heading override below. SF 
 
 ## December 6, 2026: SF Sports Night (superseded)
 
-The user requested: "add SF Sports Night for major headings and titles".
+The user requested: "add SF Sports Night for major headings and titles". The brand site and tokens used it for titles and major headings until the December 7 decision above.
 
-Use SF Sports Night for titles and major section headings in the brand site and Hawk apps. Use its supplied slant without synthetic italic or bold. Barlow remains the family for smaller headings and table headers. Open Sans remains the body face. Roboto Mono remains for numeric figures.
-
-The source document still describes Barlow and Barlow Condensed as its original heading and display choices. Keep those source words intact. Barlow remains available as the Google Workspace-compatible heading fallback.
-
-The site uses the existing SF Sports Night TrueType file from the user's QRScout project. This file retains its original copyright and author terms; it is not covered by the bundled Google Fonts licenses.
+The font file came from the user's QRScout project. It stays in assets/fonts for that Canva use, but tokens.css no longer loads it. It retains its original copyright and author terms; it is not covered by the bundled Google Fonts licenses.
 
 ## Compilation notes
 
-- The source palette table governs structured tokens when incidental source examples use #1C1C1C or #9A989A. The source examples remain verbatim in the guide.
-- Unknown production specifications remain null. Pantone 3252 C remains unverified.
-- All five retrieved grey SVGs use #A3A19E. Original assets are preserved and hashed.
-- Template placeholders remain in the original guide. The template folder also contains RHR Team Slides Template, TEMPLATE: Blank Doc, TEMPLATE: White Paper, and TEMPLATE: Thank You Note. Internal template URLs are omitted from this public repository.
+- The earlier #1C1C1C and #9A989A discrepancies are settled by the source, which now uses Charcoal #333333 for the status chiclet and Cool Grey 7 #A3A19E for the FIRST lockup divider.
+- Unknown production specifications remain null. Pantone 298 C for Clear Sky remains unverified.
+- The Clear Sky CMYK (77 · 22 · 0 · 8) equals a plain conversion of its HEX code, while §3 of the source says not to convert a value from the HEX code. The value is kept as the source gives it, and the question is in Open items.
+- All five retrieved grey SVGs use #A3A19E, and all five charcoal SVGs use #333333. Original assets are preserved and hashed.
+- The source's §8 also lists PNG versions of the logos and a cobrand-first-lockup file. Neither is included here. Third-party marks are linked rather than republished.
+- The template list comes from §11 of the source. Internal template URLs are omitted from this public repository.
+- The source removed its Owners & Open Items section. BRAND.md keeps it as §14, marked as a repository section, with a status column.
+- The source sets section headings in all caps. BRAND.md keeps title case, and drops inline bold in tables and list text as before.
 - The source's official-mark guidance is dated May 8, 2020. Consult the linked official guidelines for current terms.
-- Web sizes, focus behavior, responsive tables, and agent instructions are implementation additions. They do not rewrite the source policy.
+- Web sizes, focus behavior, responsive tables, the styled callout rail and status chiclet examples, and agent instructions are implementation additions. They do not rewrite the source policy.
